@@ -1,6 +1,13 @@
 {
   "articles": [
     {
+      "slug": "bouton-retractation-prestashop",
+      "title": "Bouton de rétractation obligatoire : comment l'ajouter sur PrestaShop",
+      "description": "Bouton de rétractation obligatoire depuis le 19 juin 2026 : pourquoi « Retours produits » ne suffit pas et comment l'ajouter sur PrestaShop.",
+      "date": "2026-12-07",
+      "category": "Rétractation"
+    },
+    {
       "slug": "prix-barres-30-jours-shopify",
       "title": "Prix barrés et règle des 30 jours : ce que doit faire une boutique Shopify",
       "description": "Prix barré : la règle des 30 jours expliquée simplement, avec un exemple chiffré et les étapes pour la régler sur Shopify sans erreur.",
