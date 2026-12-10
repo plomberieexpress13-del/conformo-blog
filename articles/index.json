@@ -1,6 +1,13 @@
 {
   "articles": [
     {
+      "slug": "gpsr-woocommerce-ajouter-informations",
+      "title": "GPSR sur WooCommerce : comment ajouter les informations de sécurité à vos fiches produits",
+      "description": "Fabricant, personne responsable, avertissements : 3 méthodes pas à pas pour afficher les informations GPSR sur vos fiches WooCommerce, avec checklist.",
+      "date": "2026-12-10",
+      "category": "GPSR"
+    },
+    {
       "slug": "bouton-retractation-prestashop",
       "title": "Bouton de rétractation obligatoire : comment l'ajouter sur PrestaShop",
       "description": "Bouton de rétractation obligatoire depuis le 19 juin 2026 : pourquoi « Retours produits » ne suffit pas et comment l'ajouter sur PrestaShop.",
