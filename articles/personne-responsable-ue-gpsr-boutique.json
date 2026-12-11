@@ -1,0 +1,47 @@
+{
+ "slug": "personne-responsable-ue-gpsr-boutique",
+ "title": "Personne responsable dans l'UE (GPSR) : qui doit la désigner et où l'indiquer sur sa boutique en ligne",
+ "metaTitle": "Personne responsable UE GPSR : qui, quand et où l'afficher",
+ "description": "Fabricant hors UE, dropshipping, marque importée : qui est la personne responsable GPSR, quelles coordonnées afficher sur vos fiches produits et comment.",
+ "date": "2026-12-11",
+ "updated": "2026-12-11",
+ "category": "GPSR",
+ "keyword": "personne responsable UE GPSR",
+ "html": "<p>Depuis le 13 décembre 2024, le règlement (UE) 2023/988 sur la sécurité générale des produits (GPSR) impose qu'un produit ne soit mis sur le marché européen que si un <strong>opérateur économique établi dans l'Union</strong> en est responsable. Quand le fabricant est établi hors de l'Union, la boutique en ligne doit afficher sur l'offre le nom et les coordonnées postale et électronique de cette « personne responsable ».</p>\n<p>Ce guide explique qui peut jouer ce rôle, dans quels cas vous devez l'indiquer et comment l'afficher concrètement sur vos fiches produits.</p>\n<h2>Ce que dit le règlement</h2>\n<p>L'article 16 du GPSR renvoie à l'article 4 du règlement (UE) 2019/1020 sur la surveillance du marché. Il pose une règle simple : pour chaque produit vendu dans l'Union, un opérateur économique établi dans l'Union doit être responsable de certaines tâches, notamment coopérer avec les autorités et les informer en cas de risque.</p>\n<p>Pour les ventes en ligne, l'article 19 du GPSR liste les informations que l'offre doit indiquer de façon claire et visible :</p>\n<ol>\n<li>le nom, la raison sociale ou la marque du fabricant, avec ses adresses postale et électronique ;</li>\n<li><strong>si le fabricant n'est pas établi dans l'Union</strong>, le nom et les coordonnées postale et électronique de la personne responsable ;</li>\n<li>les informations permettant d'identifier le produit (image, type, autre identifiant) ;</li>\n<li>les avertissements et informations de sécurité, dans une langue facilement compréhensible par les consommateurs du pays de vente.</li>\n</ol>\n<h2>Qui peut être la personne responsable ?</h2>\n<p>L'article 4 du règlement (UE) 2019/1020 prévoit plusieurs possibilités, établies dans l'Union :</p>\n<ul>\n<li><strong>le fabricant</strong> lui-même, s'il est établi dans l'Union ;</li>\n<li><strong>l'importateur</strong>, quand le fabricant n'est pas établi dans l'Union ;</li>\n<li><strong>un mandataire</strong> (représentant autorisé) désigné par écrit par le fabricant ;</li>\n<li><strong>un prestataire de services d'exécution des commandes</strong> (stockage, emballage, expédition) établi dans l'Union, quand aucun des précédents n'est établi dans l'Union.</li>\n</ul>\n<h2>Votre situation : faut-il afficher une personne responsable ?</h2>\n<table>\n<thead><tr><th>Votre cas</th><th>Ce qu'il faut afficher</th></tr></thead>\n<tbody>\n<tr><td>Vous fabriquez vous-même vos produits en France ou dans l'UE</td><td>Vos propres coordonnées comme fabricant. Pas de personne responsable distincte.</td></tr>\n<tr><td>Vous revendez une marque dont le fabricant est établi dans l'UE</td><td>Les coordonnées du fabricant. Pas de personne responsable distincte.</td></tr>\n<tr><td>Vous importez vous-même des produits fabriqués hors UE</td><td>Les coordonnées du fabricant <em>et</em> celles de la personne responsable dans l'UE. En tant qu'importateur établi dans l'UE, ce rôle vous revient souvent.</td></tr>\n<tr><td>Dropshipping depuis un fournisseur hors UE</td><td>Les coordonnées du fabricant et d'une personne responsable établie dans l'UE. Si personne n'assume ce rôle, le produit ne devrait pas être vendu dans l'Union.</td></tr>\n<tr><td>Produits de seconde main ou artisanat que vous fabriquez</td><td>Vérifiez si le produit entre dans le champ du GPSR ; si vous en êtes le fabricant dans l'UE, vos coordonnées suffisent.</td></tr>\n</tbody>\n</table>\n<p>Le cas du dropshipping est le plus délicat : beaucoup de fournisseurs ne donnent aucune adresse européenne. Avant d'ajouter un produit, demandez à votre fournisseur le nom et les coordonnées de son opérateur responsable dans l'UE, et gardez sa réponse par écrit.</p>\n<h2>Comment l'afficher sur vos fiches produits</h2>\n<p>Le règlement exige des informations « claires et visibles » sur l'offre. En pratique, un bloc dédié sur chaque fiche produit fonctionne bien, par exemple :</p>\n<blockquote><p><strong>Informations de sécurité du produit</strong><br>Fabricant : Exemple Ltd, 10 Main Street, Shenzhen, Chine – contact@exemple.com<br>Personne responsable dans l'UE : Exemple Europe SAS, 5 rue des Lilas, 69000 Lyon, France – ue@exemple.fr<br>Avertissements : Ne convient pas aux enfants de moins de 3 ans. Petits éléments : risque d'étouffement.</p></blockquote>\n<h3>Sur Shopify</h3>\n<p>Créez des métachamps de produit (Paramètres &gt; Données personnalisées &gt; Produits) pour le fabricant, la personne responsable et les avertissements, puis affichez-les dans la page produit de votre thème. Notre guide <a href=\"https://conformiteue.com/gpsr-shopify\">GPSR sur Shopify</a> détaille chaque étape.</p>\n<h3>Sur WooCommerce</h3>\n<p>Ajoutez les informations dans un onglet ou une description dédiée, ou utilisez des champs personnalisés. Voir notre article sur les <a href=\"/blog/gpsr-woocommerce-ajouter-informations\">informations GPSR sur WooCommerce</a>.</p>\n<h3>Sur PrestaShop</h3>\n<p>Utilisez les caractéristiques produit ou un bloc d'informations supplémentaires. Notre guide <a href=\"https://conformiteue.com/gpsr-prestashop\">GPSR sur PrestaShop</a> montre comment faire.</p>\n<p>Sur un catalogue de plusieurs dizaines de produits, une application évite de tout saisir à la main. Conformo permet d'enregistrer une fois vos coordonnées par défaut (fabricant, personne responsable, avertissements), de les appliquer à vos produits en un clic et d'afficher le bloc dans la langue du client. Le module GPSR est inclus dans le forfait Complet de l'app sur <a href=\"https://apps.shopify.com/conformite-ue\">le Shopify App Store</a> (30 jours d'essai gratuit), et dans le module PrestaShop et le plugin WooCommerce disponibles sur <a href=\"https://conformiteue.com/#tarif\">conformiteue.com</a>.</p>\n<h2>Les erreurs fréquentes</h2>\n<ul>\n<li><strong>Afficher seulement une marque</strong>, sans adresse postale ni adresse électronique.</li>\n<li><strong>Indiquer l'adresse du fournisseur hors UE</strong> comme seule information, sans personne responsable dans l'UE.</li>\n<li><strong>Mettre les informations seulement dans les CGV</strong> : elles doivent figurer sur l'offre du produit.</li>\n<li><strong>Ajouter un logo CE</strong> « pour rassurer » sur un produit qui n'est pas soumis au marquage CE : ce n'est pas une information GPSR et cela peut être trompeur.</li>\n</ul>\n<p>Pour vérifier en 30 secondes si vos fiches produits affichent ces informations, lancez notre <a href=\"https://audit.conformiteue.com\">audit gratuit</a>. Dans notre étude de décembre 2026 sur 141 boutiques en ligne, seules 3 affichaient à la fois le fabricant et des avertissements de sécurité.</p>\n<h2>En résumé</h2>\n<p>Si le fabricant de vos produits est établi hors de l'Union, chaque fiche produit doit indiquer le nom et les coordonnées postale et électronique d'une personne responsable établie dans l'Union : importateur, mandataire ou prestataire d'exécution des commandes. Obtenez ces informations par écrit de vos fournisseurs et affichez-les dans un bloc clair, avec les coordonnées du fabricant et les avertissements de sécurité.</p>",
+ "faq": [
+  {
+   "q": "Qui est la personne responsable dans l'UE selon le GPSR ?",
+   "r": "C'est l'opérateur économique établi dans l'Union qui est responsable du produit : le fabricant s'il est établi dans l'UE, sinon l'importateur, un mandataire désigné par écrit ou un prestataire de services d'exécution des commandes."
+  },
+  {
+   "q": "Dois-je afficher une personne responsable si mon fabricant est en France ?",
+   "r": "Non. L'article 19 du GPSR demande les coordonnées de la personne responsable seulement si le fabricant n'est pas établi dans l'Union. Les coordonnées du fabricant restent obligatoires."
+  },
+  {
+   "q": "Quelles coordonnées faut-il indiquer ?",
+   "r": "Le nom ou la raison sociale, une adresse postale et une adresse électronique, pour le fabricant et, le cas échéant, pour la personne responsable dans l'UE."
+  },
+  {
+   "q": "En dropshipping, qui est la personne responsable ?",
+   "r": "Celle que votre fournisseur ou fabricant a désignée dans l'Union, par exemple un importateur ou un mandataire. Demandez-lui ces coordonnées par écrit avant de vendre le produit."
+  },
+  {
+   "q": "Où afficher ces informations ?",
+   "r": "Sur l'offre en ligne, c'est-à-dire la fiche produit, de façon claire et visible. Un bloc « Informations de sécurité du produit » est une solution simple."
+  }
+ ],
+ "sources": [
+  {
+   "titre": "Règlement (UE) 2023/988 (GPSR) – EUR-Lex",
+   "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32023R0988"
+  },
+  {
+   "titre": "Règlement (UE) 2019/1020 sur la surveillance du marché – EUR-Lex",
+   "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32019R1020"
+  },
+  {
+   "titre": "Commission européenne – Safety Gate, obligations des entreprises",
+   "url": "https://webgate.ec.europa.eu/safety/consumers/consumers_safety_gate/obligationsForBusinesses/documents/Q&A.pdf"
+  }
+ ]
+}

@@ -1,39 +1,53 @@
 {
-  "articles": [
-    {
-      "slug": "gpsr-woocommerce-ajouter-informations",
-      "title": "GPSR sur WooCommerce : comment ajouter les informations de sécurité à vos fiches produits",
-      "description": "Fabricant, personne responsable, avertissements : 3 méthodes pas à pas pour afficher les informations GPSR sur vos fiches WooCommerce, avec checklist.",
-      "date": "2026-12-10",
-      "category": "GPSR"
-    },
-    {
-      "slug": "bouton-retractation-prestashop",
-      "title": "Bouton de rétractation obligatoire : comment l'ajouter sur PrestaShop",
-      "description": "Bouton de rétractation obligatoire depuis le 19 juin 2026 : pourquoi « Retours produits » ne suffit pas et comment l'ajouter sur PrestaShop.",
-      "date": "2026-12-07",
-      "category": "Rétractation"
-    },
-    {
-      "slug": "prix-barres-30-jours-shopify",
-      "title": "Prix barrés et règle des 30 jours : ce que doit faire une boutique Shopify",
-      "description": "Prix barré : la règle des 30 jours expliquée simplement, avec un exemple chiffré et les étapes pour la régler sur Shopify sans erreur.",
-      "date": "2026-11-30",
-      "category": "Prix barrés"
-    },
-    {
-      "slug": "gpsr-fiches-produits-shopify",
-      "title": "GPSR : quelles informations afficher sur vos fiches produits Shopify",
-      "description": "GPSR : les 4 informations obligatoires sur vos fiches produits Shopify et comment les afficher avec les métachamps, étape par étape, avec checklist.",
-      "date": "2026-11-23",
-      "category": "GPSR"
-    },
-    {
-      "slug": "bouton-retractation-shopify",
-      "title": "Bouton de rétractation obligatoire : comment l'ajouter sur Shopify",
-      "description": "Bouton de rétractation obligatoire depuis le 19 juin 2026 : ce que dit la loi et comment l'ajouter sur Shopify, étape par étape, avec checklist.",
-      "date": "2026-11-23",
-      "category": "Rétractation"
-    }
-  ]
+ "articles": [
+  {
+   "slug": "mentions-ecologiques-interdites-fiche-produit",
+   "title": "Mentions écologiques interdites sur une fiche produit : la liste et quoi écrire à la place",
+   "description": "« Écologique », « éco-responsable », « neutre en carbone »… Les mentions à retirer de vos fiches produits et comment les remplacer par des faits précis.",
+   "date": "2026-12-11",
+   "category": "Greenwashing"
+  },
+  {
+   "slug": "personne-responsable-ue-gpsr-boutique",
+   "title": "Personne responsable dans l'UE (GPSR) : qui doit la désigner et où l'indiquer sur sa boutique en ligne",
+   "description": "Fabricant hors UE, dropshipping, marque importée : qui est la personne responsable GPSR, quelles coordonnées afficher sur vos fiches produits et comment.",
+   "date": "2026-12-11",
+   "category": "GPSR"
+  },
+  {
+   "slug": "gpsr-woocommerce-ajouter-informations",
+   "title": "GPSR sur WooCommerce : comment ajouter les informations de sécurité à vos fiches produits",
+   "description": "Fabricant, personne responsable, avertissements : 3 méthodes pas à pas pour afficher les informations GPSR sur vos fiches WooCommerce, avec checklist.",
+   "date": "2026-12-10",
+   "category": "GPSR"
+  },
+  {
+   "slug": "bouton-retractation-prestashop",
+   "title": "Bouton de rétractation obligatoire : comment l'ajouter sur PrestaShop",
+   "description": "Bouton de rétractation obligatoire depuis le 19 juin 2026 : pourquoi « Retours produits » ne suffit pas et comment l'ajouter sur PrestaShop.",
+   "date": "2026-12-07",
+   "category": "Rétractation"
+  },
+  {
+   "slug": "prix-barres-30-jours-shopify",
+   "title": "Prix barrés et règle des 30 jours : ce que doit faire une boutique Shopify",
+   "description": "Prix barré : la règle des 30 jours expliquée simplement, avec un exemple chiffré et les étapes pour la régler sur Shopify sans erreur.",
+   "date": "2026-11-30",
+   "category": "Prix barrés"
+  },
+  {
+   "slug": "gpsr-fiches-produits-shopify",
+   "title": "GPSR : quelles informations afficher sur vos fiches produits Shopify",
+   "description": "GPSR : les 4 informations obligatoires sur vos fiches produits Shopify et comment les afficher avec les métachamps, étape par étape, avec checklist.",
+   "date": "2026-11-23",
+   "category": "GPSR"
+  },
+  {
+   "slug": "bouton-retractation-shopify",
+   "title": "Bouton de rétractation obligatoire : comment l'ajouter sur Shopify",
+   "description": "Bouton de rétractation obligatoire depuis le 19 juin 2026 : ce que dit la loi et comment l'ajouter sur Shopify, étape par étape, avec checklist.",
+   "date": "2026-11-23",
+   "category": "Rétractation"
+  }
+ ]
 }
