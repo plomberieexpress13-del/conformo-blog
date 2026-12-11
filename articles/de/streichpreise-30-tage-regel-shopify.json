@@ -1,0 +1,30 @@
+{
+  "slug": "streichpreise-30-tage-regel-shopify",
+  "title": "Streichpreise und 30-Tage-Regel: Was Shopify-Händler beachten müssen",
+  "metaTitle": "Streichpreise Shopify: die 30-Tage-Regel (PAngV)",
+  "description": "Streichpreise und die 30-Tage-Regel nach § 11 PAngV einfach erklärt, mit Rechenbeispiel und den Schritten für eine korrekte Umsetzung in Shopify.",
+  "date": "2026-12-11",
+  "category": "Streichpreise",
+  "keyword": "streichpreise shopify",
+  "html": "<p>Wer einen Streichpreis zeigt, muss als Referenz den niedrigsten Preis der letzten 30 Tage vor der Ermäßigung angeben. So will es die Omnibus-Richtlinie, in Deutschland umgesetzt in § 11 der Preisangabenverordnung (PAngV). Gerade zur Weihnachtszeit und im Schlussverkauf ist das eine häufige Fehlerquelle.</p>\n<h2>Ein Rechenbeispiel</h2>\n<p>Eine Tasche kostete am 1. Oktober 89,90 €, wurde vom 10. bis 20. Oktober für 69,90 € verkauft und danach wieder für 89,90 €. Am 5. November starten Sie eine Aktion für 64,90 €. Referenzpreis ist nicht 89,90 €, sondern 69,90 €, der niedrigste Preis der 30 Tage davor. Auch der Rabatt in Prozent muss von 69,90 € aus berechnet werden, wie der Gerichtshof der EU 2024 bestätigt hat.</p>\n<h2>Die Falle in Shopify</h2>\n<p>Shopify streicht einfach den Wert im Feld „Vergleichspreis“ durch, ohne die Preishistorie zu prüfen. Jede Variante hat ihren eigenen Preis, und bei mehreren Märkten auch ihre eigene Historie.</p>\n<h2>Checkliste</h2>\n<ul><li>Streichpreis = niedrigster Preis der 30 Tage vor der Aktion.</li><li>Rabatt-Badge auf diesem Preis berechnet.</li><li>Varianten und Märkte jeweils mit dem richtigen Referenzpreis.</li><li>Nachweise über die Preise aufbewahren.</li></ul>\n<p>Falsche Streichpreise gehören in Deutschland zu den häufigsten Abmahngründen.</p>\n<h2>Der schnelle Weg: Conformo</h2>\n<p>Der Tarif Complete der App Conformo speichert Ihre Preisentwicklung automatisch und zeigt unter jeder Preisaktion den niedrigsten Preis der letzten 30 Tage an, in der Sprache des Kunden.</p>",
+  "faq": [
+    {
+      "q": "Gilt die Regel auch für Rabattcodes?",
+      "r": "Sie betrifft Preisermäßigungen, die dem Verbraucher angezeigt werden, etwa Streichpreise oder Prozentangaben. Im Einzelfall wenden Sie sich an einen Rechtsanwalt."
+    },
+    {
+      "q": "Und bei einem neuen Produkt?",
+      "r": "Referenzpreis ist der niedrigste Preis seit Verkaufsbeginn."
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Preisangabenverordnung (PAngV) – gesetze-im-internet.de",
+      "url": "https://www.gesetze-im-internet.de/pangv_2022/"
+    },
+    {
+      "titre": "Richtlinie (EU) 2019/2161 – EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32019L2161"
+    }
+  ]
+}

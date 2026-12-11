@@ -1,0 +1,26 @@
+{
+  "slug": "gpsr-product-page-requirements-shopify",
+  "title": "GPSR: what to show on your Shopify product pages",
+  "metaTitle": "GPSR requirements for Shopify product pages",
+  "description": "The 4 pieces of information GPSR requires on every product page, and how to display them on Shopify with metafields, with a checklist.",
+  "date": "2026-12-11",
+  "category": "GPSR",
+  "keyword": "gpsr shopify",
+  "html": "<p>Since 13 December 2024, the General Product Safety Regulation (EU) 2023/988, known as GPSR, requires online sellers to show safety information directly on their product pages. Many Shopify stores still do not.</p>\n<h2>The 4 mandatory pieces of information</h2>\n<ol><li>The manufacturer's name or trademark, postal address and e-mail address.</li><li>If the manufacturer is outside the EU: the name and contact details of the responsible person in the EU.</li><li>Information identifying the product: picture, type and, where available, batch or serial number.</li><li>Warnings and safety information, in the language of the consumer.</li></ol>\n<p>Article 19 of the regulation lists this information for every distance sales offer.</p>\n<h2>How to display it on Shopify</h2>\n<p>Shopify has no dedicated GPSR fields. The cleanest method is metafields: in Settings, then Custom data, create product fields for the manufacturer, address, EU responsible person and warnings. Then add them to your product page from the theme editor with a text block linked to each metafield.</p>\n<p>For a large catalogue, entering the same manufacturer on every product takes time: use default values for products from the same manufacturer.</p>\n<h2>Checklist</h2>\n<ul><li>Manufacturer name, address and e-mail on every product page.</li><li>EU responsible person when the manufacturer is outside the EU.</li><li>Warnings in the customer's language.</li><li>Information visible without opening another document.</li></ul>\n<h2>The quick way: Conformo</h2>\n<p>The Complete plan of the Conformo app applies your manufacturer details and warnings to your whole catalogue in one click and shows them in a product-page block, in the customer's language.</p>",
+  "faq": [
+    {
+      "q": "Does GPSR apply to dropshipping stores?",
+      "r": "Yes. Products sold to EU consumers must show this information, and a manufacturer outside the EU needs a responsible person established in the EU."
+    },
+    {
+      "q": "Can I put everything in the product description?",
+      "r": "Yes, as long as the information is complete and clearly visible. Metafields mainly help avoid omissions."
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Regulation (EU) 2023/988 – EUR-Lex",
+      "url": "https://eur-lex.europa.eu/eli/reg/2023/988/oj"
+    }
+  ]
+}

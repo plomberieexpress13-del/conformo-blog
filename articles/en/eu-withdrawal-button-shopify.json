@@ -1,0 +1,34 @@
+{
+  "slug": "eu-withdrawal-button-shopify",
+  "title": "EU withdrawal button: how to add it to your Shopify store",
+  "metaTitle": "EU withdrawal button on Shopify: 2026 guide",
+  "description": "The EU withdrawal button is mandatory since 19 June 2026. What the law requires and how to add a compliant withdrawal function to Shopify, step by step.",
+  "date": "2026-12-11",
+  "category": "Withdrawal",
+  "keyword": "withdrawal button shopify",
+  "html": "<p>Since 19 June 2026, every online store selling to consumers in the European Union must offer a free, visible withdrawal function for the whole withdrawal period. In practice, you need a link such as “Withdraw from contract here”, a short form, a “Confirm withdrawal” button and an acknowledgement of receipt sent automatically to the customer.</p>\n<p>This article explains what the law says, what Shopify offers natively and how to set up a compliant flow.</p>\n<h2>What the law says</h2>\n<p>Directive (EU) 2023/2673 added a new obligation to the Consumer Rights Directive. For contracts concluded online that carry a right of withdrawal, the trader must provide a withdrawal function that is clearly labelled, easy to access and available throughout the withdrawal period. It applies in every EU country, including to stores based outside the EU that sell to Europeans.</p>\n<h3>The two steps</h3>\n<ul><li>The customer enters their name, the order concerned and how they want to receive the confirmation.</li><li>They confirm with a second, separate button, for example “Confirm withdrawal”.</li></ul>\n<p>The trader must then send, without delay, an acknowledgement on a durable medium (an e-mail is fine) with the content of the request and its date and time.</p>\n<h2>What Shopify offers natively</h2>\n<p>Shopify's self-serve returns and cancellations can cover part of the flow, but they go through the customer account. Guest customers, or customers who cannot log in, must also be able to withdraw easily. That is why a public link in the footer is the safest option.</p>\n<h2>Step-by-step checklist</h2>\n<ol><li>Add a “Withdraw from contract here” link to your footer, visible on every page.</li><li>Use a form that works without an account: name, order number and e-mail.</li><li>Add a separate confirmation button.</li><li>Send an automatic acknowledgement with the date and time.</li><li>Keep a record of each request as proof.</li></ol>\n<h2>The quick way: Conformo</h2>\n<p>The free plan of the Conformo app adds the withdrawal link, the two-step form, the acknowledgement e-mail and a register of requests to your Shopify store in a few clicks. The Complete plan adds GPSR, Omnibus reference prices, accessibility and anti-greenwashing.</p>",
+  "faq": [
+    {
+      "q": "Is the withdrawal button mandatory for a small Shopify store?",
+      "r": "Yes. It applies to every trader concluding distance contracts with consumers through an online interface, whatever their size. Business-to-business sales are not covered."
+    },
+    {
+      "q": "How long must the button stay available?",
+      "r": "For the whole withdrawal period, which is at least 14 days from receipt of the goods for a sale of products."
+    },
+    {
+      "q": "Do I have to send a confirmation?",
+      "r": "Yes. You must send an acknowledgement of receipt on a durable medium, such as an e-mail, without delay."
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Directive (EU) 2023/2673 – EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023L2673"
+    },
+    {
+      "titre": "Self-serve returns – Shopify Help Center",
+      "url": "https://help.shopify.com/en/manual/orders/self-serve-returns"
+    }
+  ]
+}

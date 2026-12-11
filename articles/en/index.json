@@ -1,0 +1,18 @@
+{
+  "articles": [
+    {
+      "slug": "eu-withdrawal-button-shopify",
+      "title": "EU withdrawal button: how to add it to your Shopify store",
+      "description": "The EU withdrawal button is mandatory since 19 June 2026. What the law requires and how to add a compliant withdrawal function to Shopify, step by step.",
+      "date": "2026-12-11",
+      "category": "Withdrawal"
+    },
+    {
+      "slug": "gpsr-product-page-requirements-shopify",
+      "title": "GPSR: what to show on your Shopify product pages",
+      "description": "The 4 pieces of information GPSR requires on every product page, and how to display them on Shopify with metafields, with a checklist.",
+      "date": "2026-12-11",
+      "category": "GPSR"
+    }
+  ]
+}

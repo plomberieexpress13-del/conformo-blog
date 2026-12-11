@@ -1,0 +1,26 @@
+{
+  "slug": "widerrufsbutton-shopify-einrichten",
+  "title": "Widerrufsbutton: So richten Sie ihn in Ihrem Shopify-Shop ein",
+  "metaTitle": "Widerrufsbutton für Shopify: Anleitung 2026",
+  "description": "Der Widerrufsbutton ist seit dem 19. Juni 2026 Pflicht. Was das Gesetz verlangt und wie Sie eine konforme Widerrufsfunktion in Shopify einrichten, Schritt für Schritt.",
+  "date": "2026-12-11",
+  "category": "Widerruf",
+  "keyword": "widerrufsbutton shopify",
+  "html": "<p>Seit dem 19. Juni 2026 muss jeder Online-Shop, der an Verbraucher in der Europäischen Union verkauft, eine kostenlose, gut sichtbare Widerrufsfunktion für die gesamte Widerrufsfrist anbieten. Konkret brauchen Sie einen Link wie „Vertrag hier widerrufen“, ein kurzes Formular, einen Button „Widerruf bestätigen“ und eine automatische Eingangsbestätigung an den Kunden.</p>\n<h2>Was das Gesetz sagt</h2>\n<p>Die Richtlinie (EU) 2023/2673 hat die Verbraucherrechte-Richtlinie um eine neue Pflicht ergänzt, die in Deutschland im BGB umgesetzt wurde. Bei online geschlossenen Verträgen mit Widerrufsrecht muss der Händler eine klar bezeichnete, leicht zugängliche Widerrufsfunktion bereitstellen, die während der gesamten Widerrufsfrist verfügbar ist.</p>\n<h3>Die zwei Schritte</h3>\n<ul><li>Der Kunde gibt Namen, betroffene Bestellung und den Weg für die Bestätigung an.</li><li>Er bestätigt über einen zweiten, separaten Button.</li></ul>\n<p>Anschließend muss der Händler unverzüglich eine Eingangsbestätigung auf einem dauerhaften Datenträger senden (eine E-Mail genügt), mit Inhalt, Datum und Uhrzeit des Widerrufs.</p>\n<h2>Was Shopify standardmäßig bietet</h2>\n<p>Die Rückgabe- und Stornierungsfunktionen von Shopify decken einen Teil ab, laufen aber über das Kundenkonto. Auch Gastkunden müssen einfach widerrufen können. Ein öffentlicher Link im Footer ist daher die sicherste Lösung.</p>\n<h2>Checkliste</h2>\n<ol><li>Link „Vertrag hier widerrufen“ im Footer, auf jeder Seite sichtbar.</li><li>Formular ohne Kundenkonto: Name, Bestellnummer, E-Mail.</li><li>Separater Bestätigungsbutton.</li><li>Automatische Eingangsbestätigung mit Datum und Uhrzeit.</li><li>Aufzeichnung jedes Widerrufs als Nachweis.</li></ol>\n<p>Ein fehlerhafter Widerrufsprozess ist in Deutschland ein klassischer Grund für Abmahnungen durch Wettbewerber.</p>\n<h2>Der schnelle Weg: Conformo</h2>\n<p>Der kostenlose Tarif der App Conformo fügt Ihrem Shopify-Shop mit wenigen Klicks Widerrufslink, zweistufiges Formular, Eingangsbestätigung und eine Übersicht der Anfragen hinzu, komplett auf Deutsch.</p>",
+  "faq": [
+    {
+      "q": "Ist der Widerrufsbutton auch für kleine Shops Pflicht?",
+      "r": "Ja. Die Pflicht gilt für alle Händler, die über eine Online-Oberfläche Fernabsatzverträge mit Verbrauchern schließen, unabhängig von der Größe."
+    },
+    {
+      "q": "Wie lange muss der Button verfügbar sein?",
+      "r": "Während der gesamten Widerrufsfrist, also mindestens 14 Tage ab Erhalt der Ware."
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Richtlinie (EU) 2023/2673 – EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32023L2673"
+    }
+  ]
+}
