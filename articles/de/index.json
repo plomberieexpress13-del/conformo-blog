@@ -1,6 +1,13 @@
 {
   "articles": [
     {
+      "slug": "gpsr-amazon-pflichtangaben-haendler",
+      "title": "GPSR bei Amazon: Welche Angaben Händler hinterlegen müssen (und wo)",
+      "description": "GPSR bei Amazon: Hersteller, verantwortliche Person, Warnhinweise. Was das Gesetz verlangt, was Amazon fordert und wie Sie Deaktivierungen vermeiden.",
+      "date": "2026-12-14",
+      "category": "GPSR"
+    },
+    {
       "slug": "widerrufsbutton-shopify-einrichten",
       "title": "Widerrufsbutton: So richten Sie ihn in Ihrem Shopify-Shop ein",
       "description": "Der Widerrufsbutton ist seit dem 19. Juni 2026 Pflicht. Was das Gesetz verlangt und wie Sie eine konforme Widerrufsfunktion in Shopify einrichten, Schritt für Schritt.",
