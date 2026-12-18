@@ -1,0 +1,43 @@
+{
+  "slug": "merchant-center-coordonnees-politique-retour",
+  "title": "Merchant Center : coordonnées et politique de retour, ce que Google vérifie",
+  "metaTitle": "Merchant Center : coordonnées et politique de retour",
+  "description": "Coordonnées, politique de retour, paiement sécurisé : ce que Google Merchant Center vérifie sur votre site, les erreurs fréquentes et comment corriger avant un réexamen.",
+  "date": "2026-12-18",
+  "updated": "2026-12-18",
+  "category": "Guides",
+  "keyword": "merchant center coordonnées politique de retour",
+  "html": "<p>Beaucoup de suspensions Google Merchant Center ne viennent pas des produits mais du site lui-même : Google n'arrive pas à savoir qui vend, comment contacter la boutique ou comment se passe un retour. C'est l'une des premières choses à vérifier quand un compte est bloqué pour « déclarations trompeuses » ou quand Google estime que le site doit être amélioré. Voici ce que Google demande, et comment le mettre en place sur votre boutique.</p>\n\n<h2>Ce que Google attend de votre site</h2>\n<p>Dans ses consignes pour garder un compte approuvé, Google demande quatre choses principales :</p>\n<ul>\n<li><strong>Des coordonnées claires</strong> : idéalement un formulaire de contact, une adresse email et un numéro de téléphone, et un lien vers vos réseaux sociaux.</li>\n<li><strong>Une politique de retour et de remboursement facile à trouver</strong> : l'action à faire, les conditions, le délai de retour et le délai de remboursement. Si vous n'acceptez aucun retour, il faut l'écrire clairement.</li>\n<li><strong>Un paiement sécurisé</strong> : au moins un moyen de paiement classique (carte bancaire par exemple), sur une page protégée (adresse en https).</li>\n<li><strong>Des conditions claires avant et après l'achat</strong> : modèle de paiement, frais, et un tunnel de commande qui fonctionne jusqu'au bout.</li>\n</ul>\n\n<h2>Les erreurs qui reviennent le plus</h2>\n<ul>\n<li><strong>Coordonnées différentes</strong> entre le site, les mentions légales et les paramètres de l'entreprise dans Merchant Center (nom, adresse, téléphone). Pour Google, c'est un signal de doute sur l'identité du vendeur.</li>\n<li><strong>Aucune adresse physique</strong>, ou seulement une adresse email gratuite sans nom d'entreprise.</li>\n<li><strong>Une page retours introuvable</strong>, absente du pied de page, ou un texte générique copié d'un modèle qui ne correspond pas à ce que vous faites réellement.</li>\n<li><strong>Des délais contradictoires</strong> : 14 jours sur une page, 30 jours sur une autre, autre chose dans Merchant Center.</li>\n<li><strong>Des pages vides ou de démonstration</strong> laissées par le thème (« Lorem ipsum », adresse exemple, produit test).</li>\n</ul>\n\n<h2>Comment corriger, étape par étape</h2>\n<ol>\n<li><strong>Choisissez une seule version de vos informations</strong> : nom légal, adresse, téléphone, email. Utilisez exactement la même partout.</li>\n<li><strong>Créez ou complétez une page Contact</strong> avec ces informations et un formulaire, et liez-la dans le pied de page de toutes les pages.</li>\n<li><strong>Complétez vos mentions légales</strong> : en France, un site professionnel doit indiquer notamment la dénomination, l'adresse, le numéro d'immatriculation et l'hébergeur.</li>\n<li><strong>Réécrivez votre politique de retour</strong> avec votre vrai fonctionnement : délai, état des produits accepté, qui paie le retour, délai de remboursement. Liez-la en pied de page.</li>\n<li><strong>Mettez à jour Merchant Center</strong> : paramètres de l'entreprise et politique de retour, pour qu'ils correspondent exactement au site.</li>\n<li><strong>Testez une commande</strong> jusqu'à la page de paiement pour vérifier que tout fonctionne et que les frais sont annoncés avant de payer.</li>\n<li><strong>Demandez un réexamen</strong> seulement une fois tout corrigé, en expliquant ce que vous avez changé.</li>\n</ol>\n\n<h2>Pour aller plus vite</h2>\n<p>Le <a href=\"https://conformiteue.com/scan-google-shopping\">scan Google Shopping gratuit de Conformo</a> vérifie ces points en 30 secondes. Une fois vos corrections faites, le <a href=\"https://conformiteue.com/lettre-reexamen-merchant-center\">générateur gratuit de lettre de réexamen</a> vous aide à expliquer clairement vos changements à Google. Si votre compte est déjà suspendu, voyez <a href=\"https://conformiteue.com/merchant-center-suspendu\">nos solutions pour les comptes Merchant Center suspendus</a>.</p>",
+  "faq": [
+    {
+      "q": "Faut-il obligatoirement une adresse physique sur le site ?",
+      "r": "Google demande des coordonnées claires et cohérentes. En France, les mentions légales d'un site professionnel doivent de toute façon indiquer l'adresse de l'entreprise. Une boutique sans adresse ni nom d'entreprise inspire peu confiance à Google."
+    },
+    {
+      "q": "Peut-on ne pas accepter les retours ?",
+      "r": "Google accepte une politique sans retour si elle est écrite clairement. Mais attention : pour les ventes à des consommateurs dans l'Union européenne, le droit de rétractation de 14 jours s'applique dans la plupart des cas."
+    },
+    {
+      "q": "Où mettre la politique de retour ?",
+      "r": "Sur une page dédiée, facile à trouver, idéalement liée dans le pied de page de toutes les pages, et avec les mêmes informations dans les paramètres de retour de Merchant Center."
+    },
+    {
+      "q": "Corriger ces pages suffit-il à lever une suspension ?",
+      "r": "Non. Il faut ensuite demander un réexamen depuis Merchant Center. Corrigez d'abord tout ce qui peut poser problème, car le nombre de demandes peut être limité."
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Google Merchant Center – Respecter les consignes Merchant Center pour que votre compte reste approuvé",
+      "url": "https://support.google.com/merchants/answer/12756116?hl=fr"
+    },
+    {
+      "titre": "Google Merchant Center – Déclarations trompeuses ou déceptives",
+      "url": "https://support.google.com/merchants/answer/6150127?hl=fr"
+    },
+    {
+      "titre": "Service-Public Entreprendre – Mentions obligatoires sur le site internet d'une entreprise",
+      "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F37351"
+    }
+  ]
+}

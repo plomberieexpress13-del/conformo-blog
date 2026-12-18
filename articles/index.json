@@ -1,6 +1,13 @@
 {
   "articles": [
     {
+      "slug": "merchant-center-coordonnees-politique-retour",
+      "title": "Merchant Center : coordonnées et politique de retour, ce que Google vérifie",
+      "description": "Coordonnées, politique de retour, paiement sécurisé : ce que Google Merchant Center vérifie sur votre site, les erreurs fréquentes et comment corriger avant un réexamen.",
+      "date": "2026-12-18",
+      "category": "Guides"
+    },
+    {
       "slug": "merchant-center-prix-incoherent",
       "title": "Merchant Center : « prix du produit incohérent », comment corriger",
       "description": "Merchant Center affiche « prix du produit incohérent » ? Causes fréquentes (promos, variantes, devises, données structurées) et correction pas à pas avant la suspension.",
