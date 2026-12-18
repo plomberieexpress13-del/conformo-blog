@@ -1,0 +1,55 @@
+{
+  "slug": "merchant-center-prix-incoherent",
+  "title": "Merchant Center : « prix du produit incohérent », comment corriger",
+  "metaTitle": "Prix du produit incohérent Merchant Center : corriger",
+  "description": "Merchant Center affiche « prix du produit incohérent » ? Causes fréquentes (promos, variantes, devises, données structurées) et correction pas à pas avant la suspension.",
+  "date": "2026-12-18",
+  "updated": "2026-12-18",
+  "category": "Guides",
+  "keyword": "merchant center prix incohérent",
+  "html": "<p>Si Google Merchant Center affiche « Prix du produit incohérent » (en anglais <em>Mismatched product price</em>), c'est que le prix envoyé dans votre flux produits n'est pas le même que celui que Google lit sur votre page produit. Le produit concerné est refusé et, si les écarts se répètent ou touchent beaucoup de produits, c'est tout le compte qui peut être suspendu. La bonne nouvelle : c'est l'une des erreurs les plus simples à corriger, à condition de trouver d'où vient l'écart.</p>\n\n<h2>Ce que Google vérifie exactement</h2>\n<p>Google compare trois choses : le prix de l'attribut <code>price</code> dans votre flux, le prix affiché sur la page produit et le prix indiqué dans les données structurées de cette page (le code invisible que Google lit pour comprendre vos produits). Les trois doivent être identiques, dans la devise du pays ciblé. Attention : Google lit le code HTML renvoyé par votre serveur. Un prix qui ne s'affiche qu'après le chargement d'un script peut donc être mal lu.</p>\n<p>Selon l'aide Google, un prix incohérent peut entraîner le refus du produit et, dans les cas répétés, la suspension du compte. Google traite ces écarts comme des erreurs graves, même quand il corrige lui-même certains prix grâce aux mises à jour automatiques.</p>\n\n<h2>Les causes les plus fréquentes</h2>\n<ul>\n<li><strong>Un décalage dans le temps.</strong> Vous changez un prix sur la boutique, mais le flux n'est mis à jour que quelques heures plus tard. Pendant ce temps, Google voit deux prix différents.</li>\n<li><strong>Des promotions mal datées.</strong> Une promotion (<code>sale_price</code>) avec une mauvaise date de début, de fin ou un mauvais fuseau horaire affiche un prix réduit dans Google alors que la page montre déjà le prix normal, ou l'inverse.</li>\n<li><strong>Des données structurées incorrectes.</strong> Certains thèmes ou applications écrivent dans le code un prix différent de celui affiché : prix de la première variante, ancien prix, prix hors taxes.</li>\n<li><strong>Plusieurs devises ou plusieurs marchés.</strong> Sur Shopify Markets ou avec un convertisseur de devises, le prix affiché à Google peut ne pas être celui du pays ciblé par le flux.</li>\n<li><strong>Les variantes.</strong> Une taille ou une couleur plus chère que les autres, alors que le flux envoie un seul prix pour toutes.</li>\n<li><strong>Des frais ajoutés au paiement.</strong> Des frais de service ou de préparation qui n'apparaissent qu'au moment de payer doivent être déclarés dans Merchant Center avec les frais de livraison.</li>\n</ul>\n\n<h2>Comment corriger, étape par étape</h2>\n<ol>\n<li><strong>Repérez les produits concernés</strong> dans Merchant Center, onglet Produits, puis À traiter. Notez le prix lu par Google et celui de votre flux.</li>\n<li><strong>Testez une page produit</strong> avec l'outil de test des résultats enrichis de Google : vous voyez le prix exact que Google lit dans le code de la page.</li>\n<li><strong>Corrigez à la source</strong>, c'est-à-dire dans votre boutique ou votre application de flux (Google &amp; YouTube sur Shopify, l'extension Google for WooCommerce, votre module PrestaShop), plutôt que dans Merchant Center : sinon l'erreur reviendra à la prochaine synchronisation.</li>\n<li><strong>Vérifiez vos promotions</strong> : dates de début et de fin, fuseau horaire, et que le prix barré correspond bien à un vrai prix précédent.</li>\n<li><strong>Activez les mises à jour automatiques des articles</strong> dans Merchant Center (onglet Automatisations) : Google ajuste alors les petits écarts de prix à partir de votre site. Ce n'est pas une solution miracle : si trop de produits sont en écart, Google arrête ces mises à jour.</li>\n<li><strong>Demandez un examen</strong> une fois tout corrigé. Si le prix était déjà juste, vous pouvez indiquer que vous n'êtes pas d'accord avec le problème.</li>\n</ol>\n\n<h2>Si votre compte est déjà suspendu</h2>\n<p>Quand l'incohérence de prix a conduit à une suspension du compte, corrigez d'abord tous les produits concernés, vérifiez le reste de la boutique (coordonnées, politique de retour, frais de livraison), puis seulement demandez un réexamen. Le nombre de demandes peut être limité : mieux vaut une seule demande, bien préparée.</p>\n<p>Pour savoir en quelques secondes si votre boutique présente ce type de problème, vous pouvez lancer <a href=\"https://conformiteue.com/scan-google-shopping\">le scan Google Shopping gratuit de Conformo</a>. Si votre compte est déjà bloqué, consultez <a href=\"https://conformiteue.com/merchant-center-suspendu\">notre page dédiée aux comptes Merchant Center suspendus</a>.</p>",
+  "faq": [
+    {
+      "q": "Un prix incohérent peut-il faire suspendre tout le compte ?",
+      "r": "Oui. Le premier effet est le refus des produits concernés, mais Google indique que des incohérences de prix peuvent entraîner la suspension du compte, surtout si elles sont nombreuses ou répétées."
+    },
+    {
+      "q": "Combien de temps après la correction le produit est-il réapprouvé ?",
+      "r": "Google réexplore les produits refusés dans les heures ou les jours qui suivent. Si le prix correspond désormais, le produit est réapprouvé automatiquement. Une demande d'examen manuelle peut prendre jusqu'à 12 heures."
+    },
+    {
+      "q": "Faut-il corriger le prix dans Merchant Center ou dans la boutique ?",
+      "r": "Dans la boutique ou dans l'application qui envoie le flux. Une correction faite seulement dans Merchant Center risque d'être écrasée à la prochaine synchronisation."
+    },
+    {
+      "q": "Les mises à jour automatiques des articles suffisent-elles ?",
+      "r": "Elles corrigent les petits décalages de prix, mais Google continue de considérer les écarts comme des erreurs graves, et les arrête si trop de produits sont inexacts. Il faut donc corriger la cause."
+    },
+    {
+      "q": "Pourquoi Google lit-il un autre prix que celui que je vois ?",
+      "r": "Souvent à cause des données structurées de la page (prix d'une autre variante, ancien prix, prix hors taxes) ou d'un prix affiché par un script après le chargement de la page. L'outil de test des résultats enrichis de Google montre le prix qu'il lit."
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Google Merchant Center – Résoudre le problème : prix du produit incohérent",
+      "url": "https://support.google.com/merchants/answer/6098334?hl=fr"
+    },
+    {
+      "titre": "Google Merchant Center – How to fix: Mismatched product price",
+      "url": "https://support.google.com/merchants/answer/12159029"
+    },
+    {
+      "titre": "Google Merchant Center – How to fix: Automatic updates: Mismatched price",
+      "url": "https://support.google.com/merchants/answer/14916353?hl=en"
+    },
+    {
+      "titre": "Google Merchant Center – Mises à jour automatiques des articles",
+      "url": "https://support.google.com/merchants/answer/6098260"
+    },
+    {
+      "titre": "Google Merchant Center – How to fix: Inaccurate prices (checkout)",
+      "url": "https://support.google.com/merchants/answer/10330822"
+    }
+  ]
+}

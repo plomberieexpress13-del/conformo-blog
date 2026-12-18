@@ -1,6 +1,13 @@
 {
   "articles": [
     {
+      "slug": "merchant-center-prix-incoherent",
+      "title": "Merchant Center : « prix du produit incohérent », comment corriger",
+      "description": "Merchant Center affiche « prix du produit incohérent » ? Causes fréquentes (promos, variantes, devises, données structurées) et correction pas à pas avant la suspension.",
+      "date": "2026-12-18",
+      "category": "Guides"
+    },
+    {
       "slug": "merchant-center-suspendu-declarations-trompeuses",
       "title": "Merchant Center suspendu pour déclarations trompeuses : que faire ?",
       "description": "Compte Merchant Center suspendu pour déclarations trompeuses ? Les causes fréquentes, la checklist de corrections et le réexamen pas à pas.",
