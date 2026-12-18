@@ -1,0 +1,35 @@
+{
+  "slug": "google-shopping-points-bloquants-etude",
+  "title": "Google Shopping : les 5 corrections à faire en priorité, d'après 135 boutiques",
+  "metaTitle": "Google Shopping : 5 corrections prioritaires",
+  "description": "56 % des boutiques ont au moins un point bloquant pour Google Merchant Center. Les 5 corrections qui reviennent le plus, d'après notre étude sur 135 boutiques.",
+  "date": "2026-12-18",
+  "updated": "2026-12-18",
+  "category": "Guides",
+  "keyword": "google shopping point bloquant",
+  "html": "<p>Nous avons vérifié 135 boutiques en ligne françaises avec les points que Google contrôle avant de suspendre un compte Merchant Center. Résultat : <strong>56 % ont au moins un point bloquant</strong>. Bonne nouvelle : les manques sont presque toujours les mêmes, et se corrigent en quelques heures. Voici les cinq à traiter en premier, du plus fréquent au moins fréquent. Les chiffres complets sont dans <a href=\"https://conformiteue.com/etude-google-shopping-2026\">l'étude Google Shopping de décembre 2026</a>.</p>\n<h2>1. Compléter vos coordonnées (56 % des boutiques)</h2>\n<p>Affichez ensemble le nom de l'entreprise, une adresse postale, un email et un téléphone, sur la page Contact et dans le pied de page. Ce sont les mêmes informations que dans vos mentions légales et dans Merchant Center.</p>\n<h2>2. Écrire une vraie politique de livraison (54 %)</h2>\n<p>Zones livrées, modes, frais et délais en jours ouvrés, sur une page liée dans le pied de page. Notre guide détaille <a href=\"https://conformiteue.com/blog/politique-livraison-google-merchant-center\">ce que doit contenir la page de livraison</a>.</p>\n<h2>3. Rendre la politique de retour trouvable (50 %)</h2>\n<p>Délai de retour, état du produit, frais, remboursement : 28 % des boutiques n'avaient aucune page de retour trouvable. Liez-la dans le pied de page de toutes les pages.</p>\n<h2>4. Publier des mentions légales complètes (45 %)</h2>\n<p>Raison sociale, forme juridique, adresse, immatriculation, responsable de la publication et hébergeur. En France, elles sont de toute façon obligatoires pour un site professionnel.</p>\n<h2>5. Afficher CGV et politique de confidentialité (44 %)</h2>\n<p>Deux pages distinctes, accessibles depuis le pied de page et au moment de la commande.</p>\n<h2>Et le reste ?</h2>\n<p>Les erreurs grossières sont rares : textes de démonstration oubliés (1 %), site sans HTTPS (3 %), promesses exagérées (7 %). Les suspensions viennent donc surtout d'informations qui manquent, pas d'un site négligé.</p>\n<h2>Vérifier votre boutique</h2>\n<p>Le <a href=\"https://conformiteue.com/scan-google-shopping\">scan Google Shopping gratuit</a> fait les 12 mêmes contrôles que l'étude et vous donne la liste de ce qu'il faut corriger. Corriger ces points réduit le risque, mais la décision finale appartient toujours à Google.</p>",
+  "faq": [
+    {
+      "q": "Un point bloquant veut-il dire que ma boutique sera suspendue ?",
+      "r": "Non. Il signifie qu'une information demandée par Google n'a pas été trouvée sur votre site. Le risque est plus élevé, mais Google décide seul."
+    },
+    {
+      "q": "Par quoi commencer si j'ai plusieurs points à corriger ?",
+      "r": "Par les coordonnées, la livraison et les retours : ce sont les manques les plus fréquents et ceux que Google regarde en premier."
+    },
+    {
+      "q": "Comment l'étude a-t-elle été faite ?",
+      "r": "Avec le scan Google Shopping de Conformo, sur 135 boutiques françaises le 18 décembre 2026. La méthode et les limites sont détaillées sur la page de l'étude."
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Étude Conformo Google Shopping, décembre 2026",
+      "url": "https://conformiteue.com/etude-google-shopping-2026"
+    },
+    {
+      "titre": "Google Merchant Center – Vérification du respect des règles (exigences liées au site)",
+      "url": "https://developers.google.com/merchant/storebuilder/online/sections/1_6_policy_check?hl=fr"
+    }
+  ]
+}

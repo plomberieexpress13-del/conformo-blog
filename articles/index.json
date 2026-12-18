@@ -1,6 +1,20 @@
 {
   "articles": [
     {
+      "slug": "google-shopping-points-bloquants-etude",
+      "title": "Google Shopping : les 5 corrections à faire en priorité, d'après 135 boutiques",
+      "description": "56 % des boutiques ont au moins un point bloquant pour Google Merchant Center. Les 5 corrections qui reviennent le plus, d'après notre étude sur 135 boutiques.",
+      "date": "2026-12-18",
+      "category": "Guides"
+    },
+    {
+      "slug": "politique-livraison-google-merchant-center",
+      "title": "Politique de livraison : ce que Google Merchant Center attend de votre boutique",
+      "description": "54 % des boutiques ont une politique de livraison absente ou incomplète. Délais, frais, zones : ce que Google Merchant Center attend et comment corriger votre page.",
+      "date": "2026-12-18",
+      "category": "Guides"
+    },
+    {
       "slug": "merchant-center-coordonnees-politique-retour",
       "title": "Merchant Center : coordonnées et politique de retour, ce que Google vérifie",
       "description": "Coordonnées, politique de retour, paiement sécurisé : ce que Google Merchant Center vérifie sur votre site, les erreurs fréquentes et comment corriger avant un réexamen.",

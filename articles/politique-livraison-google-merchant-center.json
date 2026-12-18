@@ -1,0 +1,43 @@
+{
+  "slug": "politique-livraison-google-merchant-center",
+  "title": "Politique de livraison : ce que Google Merchant Center attend de votre boutique",
+  "metaTitle": "Politique de livraison et Google Merchant Center",
+  "description": "54 % des boutiques ont une politique de livraison absente ou incomplète. Délais, frais, zones : ce que Google Merchant Center attend et comment corriger votre page.",
+  "date": "2026-12-18",
+  "updated": "2026-12-18",
+  "category": "Guides",
+  "keyword": "politique de livraison merchant center",
+  "html": "<p>Délais, frais de port et zones de livraison : avant de diffuser vos produits sur Google Shopping, Google vérifie qu'un acheteur peut trouver ces informations sur votre site. Dans <a href=\"https://conformiteue.com/etude-google-shopping-2026\">notre étude de décembre 2026 sur 135 boutiques françaises</a>, 54 % avaient une politique de livraison absente ou incomplète, et 27 % n'avaient aucune page de livraison trouvable depuis le site.</p>\n<h2>Pourquoi Google regarde la livraison</h2>\n<p>Pour Google, le délai et les frais de livraison font partie des informations qui permettent à un acheteur de décider en confiance. Si elles manquent, ou si elles ne correspondent pas à ce que vous avez déclaré dans Merchant Center, le site peut être jugé peu fiable. C'est l'un des motifs fréquents derrière une suspension pour « déclarations trompeuses ».</p>\n<h2>Ce que doit contenir votre page de livraison</h2>\n<ul>\n<li><strong>Les pays ou zones livrés</strong>, par exemple France métropolitaine, Union européenne.</li>\n<li><strong>Les modes de livraison</strong> proposés (Colissimo, point relais, transporteur…).</li>\n<li><strong>Les frais</strong> pour chaque mode, et le seuil de livraison gratuite s'il existe.</li>\n<li><strong>Les délais</strong> : temps de préparation de la commande et temps de transport, en jours ouvrés.</li>\n<li><strong>Ce qui se passe en cas de retard ou de colis perdu</strong>, et qui contacter.</li>\n</ul>\n<h2>Les erreurs qui reviennent le plus</h2>\n<ul>\n<li>La page existe mais n'est liée nulle part : ni dans le pied de page, ni dans le panier.</li>\n<li>Les frais affichés sur le site ne sont pas les mêmes que ceux saisis dans Merchant Center.</li>\n<li>Des délais vagues (« livraison rapide ») au lieu d'un nombre de jours.</li>\n<li>Une page copiée d'un modèle, avec des transporteurs ou des pays que vous ne proposez pas.</li>\n</ul>\n<h2>Comment corriger, étape par étape</h2>\n<ol>\n<li>Écrivez une page « Livraison » avec les cinq points ci-dessus, en chiffres précis.</li>\n<li>Ajoutez son lien dans le pied de page de toutes les pages, à côté des CGV et de la politique de retour.</li>\n<li>Recopiez exactement les mêmes frais et délais dans les paramètres de livraison de Merchant Center.</li>\n<li>Vérifiez sur une fiche produit que le prix de livraison affiché au panier correspond.</li>\n<li>Seulement ensuite, si votre compte est suspendu, demandez un réexamen.</li>\n</ol>\n<h2>Pour aller plus vite</h2>\n<p>Le <a href=\"https://conformiteue.com/scan-google-shopping\">scan Google Shopping gratuit</a> vérifie en 30 secondes si votre page de livraison est trouvée et complète, avec 11 autres points que Google contrôle. Il ne garantit pas la décision de Google, mais il vous dit quoi corriger avant de demander un réexamen.</p>",
+  "faq": [
+    {
+      "q": "La livraison gratuite dispense-t-elle d'une page de livraison ?",
+      "r": "Non. Même gratuite, la livraison a des délais et des zones. Une page claire reste nécessaire pour que l'acheteur et Google trouvent ces informations."
+    },
+    {
+      "q": "Faut-il indiquer des délais exacts ?",
+      "r": "Indiquez une fourchette en jours ouvrés (par exemple 2 à 4 jours) plutôt qu'une formule vague. Elle doit correspondre à ce que vous déclarez dans Merchant Center."
+    },
+    {
+      "q": "Où mettre le lien vers la page de livraison ?",
+      "r": "Dans le pied de page de toutes les pages, et idéalement dans le panier ou sur les fiches produits."
+    },
+    {
+      "q": "Une page de livraison complète suffit-elle à lever une suspension ?",
+      "r": "Non. Elle corrige un point fréquent, mais Google décide seul après un réexamen. Vérifiez aussi vos coordonnées, votre politique de retour et vos mentions légales."
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Google Search Central – Configurer les informations sur la livraison et les retours dans la Search Console",
+      "url": "https://developers.google.com/search/blog/2024/07/configure-shipping-and-returns-search-console?hl=fr"
+    },
+    {
+      "titre": "Google Merchant Center – Vérification du respect des règles (exigences liées au site)",
+      "url": "https://developers.google.com/merchant/storebuilder/online/sections/1_6_policy_check?hl=fr"
+    },
+    {
+      "titre": "Étude Conformo Google Shopping, décembre 2026",
+      "url": "https://conformiteue.com/etude-google-shopping-2026"
+    }
+  ]
+}
