@@ -1,0 +1,59 @@
+{
+  "slug": "merchant-center-website-needs-improvement",
+  "title": "Merchant Center \"Website needs improvement\": what it means and how to fix it",
+  "metaTitle": "Merchant Center website needs improvement: how to fix it",
+  "description": "\"Website needs improvement\" in Merchant Center? The 3 things Google checks, a fix checklist for Shopify, PrestaShop and WooCommerce, and the review steps.",
+  "date": "2026-12-21",
+  "updated": "2026-12-21",
+  "category": "Guides",
+  "keyword": "merchant center website needs improvement",
+  "html": "<p>\"Website needs improvement\" (sometimes shown as \"Website or online store needs improvement\") means Google could not confirm that your store is finished, complete and trustworthy. Until the issue is resolved, your products are not fully eligible for Shopping ads and free listings: you need to fix the website itself, then request a review in Merchant Center.</p>\n<p>The good news: this issue is almost always about concrete, checkable things — missing information, leftover template content or broken links. This guide explains what Google checks, how to fix it on Shopify, PrestaShop and WooCommerce, and how to request a review without wasting attempts.</p>\n\n<h2>What \"Website needs improvement\" means</h2>\n<p>The issue appears at account level, in the <strong>Needs attention</strong> tab of Merchant Center. It does not target one product but your whole store. Google's matching help page is titled <strong>\"How to fix: Check if your online store is fully functional\"</strong>.</p>\n<p>Google says your website must be fully functional and customised for your business. A site that still looks like a template — demo theme content, empty pages, dead links — prevents your store from being verified as a trusted business, and keeps your products from being fully eligible for free listings and Shopping ads.</p>\n<p>This is not a product feed problem. Editing titles or images will not clear it. The website is what needs fixing.</p>\n\n<h3>Not the same as a misrepresentation suspension</h3>\n<p>This issue is separate from a <a href=\"https://conformiteue.com/en/blog/merchant-center-suspended-misrepresentation\">misrepresentation suspension</a>. Both often involve the same pages (contact, returns, shipping) and can show up together, but each is listed separately in the Needs attention tab and each needs its own review request. Fixing one does not automatically clear the other.</p>\n\n<h2>The 3 things Google checks</h2>\n<table>\n<thead><tr><th>Check</th><th>What Google expects</th><th>Typical problems</th></tr></thead>\n<tbody>\n<tr><td>1. Required information</td><td>Contact details and policy pages a shopper needs</td><td>No contact details, no return policy, no About page, no shipping information</td></tr>\n<tr><td>2. Placeholders</td><td>No template text or images left on the site</td><td>\"Lorem Ipsum\", demo theme images, \"Add customer reviews here\" blocks</td></tr>\n<tr><td>3. Broken links</td><td>Every link works and goes to the right page</td><td>404 errors, links that redirect to the home page, social icons pointing to the wrong page</td></tr>\n</tbody>\n</table>\n\n<h3>1. Required information</h3>\n<p>Google's guidelines for keeping an account approved spell out what shoppers should find:</p>\n<ul>\n<li><strong>Clear contact details</strong>: contact form, email or phone number.</li>\n<li><strong>A detailed return and refund policy</strong>: the process, conditions, return window and refund timeframe — or an explicit statement if you do not accept returns.</li>\n<li><strong>Terms and fees shown clearly</strong> before and after purchase, including shipping costs.</li>\n<li><strong>At least one conventional payment method</strong>, such as a credit or debit card.</li>\n<li><strong>Secure checkout</strong>: sensitive data such as card numbers must be collected on an SSL-protected (HTTPS) page.</li>\n</ul>\n<p>For EU stores, these pages overlap with legal duties: the Directive on electronic commerce (2000/31/EC) already requires online businesses to show their name, geographic address and contact details, including an email address.</p>\n\n<h3>2. Placeholders</h3>\n<p>This is the most underestimated cause. A theme installed in a hurry often leaves traces: a \"Your message here\" banner, fake testimonials, an About page with demo text, a sample theme image. To Google, that signals an unfinished store. Also check pages nobody visits: the 404 page, the footer, auto-generated policy pages never reviewed, and products with no description.</p>\n\n<h3>3. Broken links</h3>\n<p>Google checks that links do not return 404 errors or redirect to the home page instead of the intended page. Start with footer links (Shipping, Returns, Contact) and social icons: many themes point to facebook.com or instagram.com by default rather than to your account.</p>\n\n<h2>Pre-review checklist</h2>\n<ul>\n<li>The store is public: no password, maintenance mode or \"coming soon\" page.</li>\n<li>A Contact page exists with at least one working contact method, linked in the footer.</li>\n<li>Your business name and address are identical on the site and in Merchant Center.</li>\n<li>The return and refund policy states the process, timeframes and who pays for returns.</li>\n<li>The shipping page lists countries, delivery times and costs, consistent with Merchant Center.</li>\n<li>Terms and privacy policy are online and linked in the footer.</li>\n<li>The About page really describes your business.</li>\n<li>No Lorem Ipsum, no demo images, no fake reviews.</li>\n<li>Every menu, footer and social link works.</li>\n<li>Every product page has an accurate description, price and availability.</li>\n<li>Shoppers can add to cart and reach an HTTPS checkout.</li>\n</ul>\n<p>Merchants on the Shopify Community add two useful tips: avoid having two different contact pages, and keep exactly the same business name and address everywhere. These are not written Google rules, but they remove ambiguity.</p>\n<p>To save time, run our <a href=\"https://conformiteue.com/en/google-shopping-scan\">free Google Shopping scan</a>: it checks 12 points of your store the way Merchant Center does and gives you a protection score out of 100, with the fix for each missing point.</p>\n\n<h2>How to fix it on your platform</h2>\n<h3>Shopify</h3>\n<p>Shopify's Help Center lists the Google &amp; YouTube channel requirements, which closely match Google's checks:</p>\n<ol>\n<li>Your online store must not be password-protected (Online Store, then Preferences).</li>\n<li>Add a valid payment provider.</li>\n<li>Publish a Refund policy and Terms of service (Settings, then Policies) and add them to your footer menu.</li>\n<li>Show at least one contact method: email, phone, mailing address or contact form.</li>\n<li>Ship to a supported country and sell in that country's currency.</li>\n</ol>\n<p>Conformo's Shopify app is <a href=\"https://apps.shopify.com/conformite-ue\">available on the Shopify App Store</a>: the Free plan includes one Google Shopping scan per month, and the Complete plan creates missing Contact and legal notice pages and monitors your store every day.</p>\n<h3>PrestaShop</h3>\n<ol>\n<li>Make sure the shop is not in maintenance mode (Shop Parameters, then General, Maintenance tab).</li>\n<li>Review your content pages (Design, then Pages): default pages such as About us or Delivery often contain sample text.</li>\n<li>Check the footer link block and store contact details.</li>\n<li>Remove demo banners and demo products.</li>\n</ol>\n<h3>WooCommerce</h3>\n<ol>\n<li>Make sure the site is live, not in \"coming soon\" or maintenance mode.</li>\n<li>Create or review Contact, Shipping, Returns, Terms and Privacy pages, and assign the terms and privacy pages in the settings.</li>\n<li>Delete sample products and demo content.</li>\n<li>If you use Google for WooCommerce, check its requirements page.</li>\n</ol>\n\n<h2>How to request a review</h2>\n<ol>\n<li>In Merchant Center, go to <strong>Products</strong>, then the <strong>Needs attention</strong> tab.</li>\n<li>Open the account-level setup and policy issues.</li>\n<li>For this issue, select <strong>I fixed the issue</strong>, then <strong>Request review</strong>.</li>\n</ol>\n<p>According to Google's help pages, recrawls usually finish within 24 to 48 hours, and account-level reviews can take up to seven business days. Review requests may be limited, and a one-week cool-down period can start if issues are still unresolved after a second request. So fix everything first, then request once. If your account is already suspended, Google alone decides on reinstatement — but a clean, complete store is your best case.</p>\n\n<h2>Conclusion</h2>\n<p>\"Website needs improvement\" is Google telling you your store does not yet look finished. Add missing information, remove template leftovers, fix links, align your details with Merchant Center, then request one careful review. Start with the <a href=\"https://conformiteue.com/en/google-shopping-scan\">free Google Shopping scan</a> and read our <a href=\"https://conformiteue.com/en/google-shopping-shield\">Google Shopping Shield guide</a>.</p>",
+  "faq": [
+    {
+      "q": "What does \"Website needs improvement\" mean in Google Merchant Center?",
+      "r": "Google could not confirm your store is complete and fully functional. It checks three things: required information (contact, returns, shipping, About), no placeholder text or images, and no broken links. Until it is fixed, your products are not fully eligible for Shopping ads and free listings."
+    },
+    {
+      "q": "Is it the same as a misrepresentation suspension?",
+      "r": "No. They are separate issues, even though they often involve the same pages. They can appear together, and each needs its own review request."
+    },
+    {
+      "q": "How long does the review take?",
+      "r": "Google says recrawls usually finish within 24 to 48 hours. For account-level issues, it mentions up to seven business days, and you receive an email with the outcome."
+    },
+    {
+      "q": "Does Google tell me which page failed?",
+      "r": "Usually not. Check the whole store: contact, returns, shipping and About pages, the footer, product pages and social media links."
+    },
+    {
+      "q": "Can Conformo guarantee the issue will be cleared?",
+      "r": "No. Conformo helps you find and fix what Google checks, but Google alone decides the outcome of a review."
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Google Merchant Center Help – How to fix: Check if your online store is fully functional",
+      "url": "https://support.google.com/merchants/answer/12056511?hl=en"
+    },
+    {
+      "titre": "Google Merchant Center Help – Request a review of your issues",
+      "url": "https://support.google.com/merchants/answer/13585221?hl=en"
+    },
+    {
+      "titre": "Google Merchant Center Help – Follow Merchant Center guidelines to keep your account approved",
+      "url": "https://support.google.com/merchants/answer/12756116?hl=en"
+    },
+    {
+      "titre": "Shopify Help Center – Google & YouTube channel requirements",
+      "url": "https://help.shopify.com/en/manual/online-sales-channels/marketplaces/google/requirements"
+    },
+    {
+      "titre": "WooCommerce – Google for WooCommerce requirements",
+      "url": "https://woocommerce.com/document/google-for-woocommerce/get-started/requirements/"
+    },
+    {
+      "titre": "EUR-Lex – Directive 2000/31/EC on electronic commerce",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32000L0031"
+    }
+  ]
+}
