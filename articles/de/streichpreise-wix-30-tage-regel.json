@@ -1,0 +1,51 @@
+{
+  "slug": "streichpreise-wix-30-tage-regel",
+  "title": "Streichpreise bei Wix: die 30-Tage-Regel richtig umsetzen",
+  "metaTitle": "Streichpreise Wix: die 30-Tage-Regel nach § 11 PAngV",
+  "description": "Wix streicht Ihr Preisfeld durch, nicht den niedrigsten Preis der letzten 30 Tage. So setzen Sie Sale-Preise PAngV-konform um.",
+  "date": "2026-12-24",
+  "updated": "2026-12-24",
+  "category": "Streichpreise",
+  "keyword": "streichpreise wix",
+  "html": "<p>Wer im Wix-Shop mit einem Streichpreis wirbt, muss den niedrigsten Gesamtpreis der letzten 30 Tage vor der Preisermäßigung angeben. Wix prüft das nicht: Durchgestrichen wird einfach der Wert im Feld <strong>Preis</strong> des Produkts, egal, wie Ihre Preishistorie aussieht.</p>\n<p>Die Regel stammt aus der Omnibus-Richtlinie und steht in Deutschland in § 11 der Preisangabenverordnung (PAngV). Hier lesen Sie, was gilt, wo Wix-Shops typischerweise Fehler machen und wie Sie Sale-Preise Schritt für Schritt korrekt einstellen.</p>\n\n<h2>Die 30-Tage-Regel nach § 11 PAngV</h2>\n<p>Wer gegenüber Verbrauchern eine Preisermäßigung für eine Ware bekannt gibt, muss den <strong>niedrigsten Gesamtpreis</strong> angeben, den er innerhalb der letzten 30 Tage vor der Ermäßigung gegenüber Verbrauchern angewendet hat (§ 11 Abs. 1 PAngV). Grundlage ist Artikel 6a der Richtlinie 98/6/EG, eingefügt durch die Omnibus-Richtlinie (EU) 2019/2161.</p>\n<p>Der Gerichtshof der EU hat am 26. September 2024 (Rechtssache C-330/23, Aldi Süd) klargestellt: Auch ein Rabatt in Prozent muss auf Grundlage dieses niedrigsten Preises berechnet werden. Ein Badge „-30 %“, der von einem höheren Preis ausgeht, ist irreführend.</p>\n<h3>Ausnahmen</h3>\n<ul>\n<li><strong>Schrittweise Ermäßigungen</strong> (§ 11 Abs. 2 PAngV): Sinkt der Preis ohne Unterbrechung in mehreren Stufen, darf der niedrigste Preis vor Beginn dieser Ermäßigungsaktion angegeben werden.</li>\n<li><strong>Individuelle Preisermäßigungen</strong> sowie Ermäßigungen für schnell verderbliche Waren oder Waren mit kurzer Haltbarkeit wegen drohenden Verderbs sind ausgenommen (§ 11 Abs. 4 PAngV), wenn dies für Verbraucher klar erkennbar ist.</li>\n</ul>\n\n<h2>So zeigt Wix einen Streichpreis an</h2>\n<p>In Wix Stores stellen Sie einen Sale pro Produkt im Abschnitt <strong>Preisgestaltung</strong> mit dem Schalter <strong>Sale-Angebot</strong> ein. Danach wählen Sie:</p>\n<ul>\n<li><strong>Prozentualer Rabatt</strong>,</li>\n<li><strong>Rabattbetrag</strong> oder</li>\n<li><strong>Aktionspreis</strong>, also direkt den reduzierten Preis.</li>\n</ul>\n<p>Laut Wix-Hilfe wird der Originalpreis dann neben dem reduzierten Preis durchgestrichen angezeigt. Dieser „Originalpreis“ ist schlicht das Preisfeld des Produkts, ohne Abgleich mit einer Preishistorie.</p>\n<p>Für mehrere Produkte gibt es eine Sammelfunktion: Produkte markieren, <strong>Weitere Aktionen</strong>, dann <strong>Sale-Preis festlegen</strong>. Hier ist nur ein prozentualer Rabatt möglich, berechnet auf das Preisfeld jedes Produkts.</p>\n\n<h2>Vier typische Fehler bei Wix</h2>\n<h3>1. Den „regulären“ Preis durchstreichen</h3>\n<p>Eine Wolldecke kostet normalerweise 60 €. Eine Woche im November war sie für 48 € im Angebot, danach wieder für 60 €. Am 1. Dezember reduzieren Sie auf 45 €.</p>\n<table>\n<thead><tr><th>Zeitraum</th><th>Angezeigter Preis</th></tr></thead>\n<tbody>\n<tr><td>1.–14. November</td><td>60 €</td></tr>\n<tr><td>15.–21. November</td><td>48 € (kurze Aktion)</td></tr>\n<tr><td>22.–30. November</td><td>60 €</td></tr>\n<tr><td>Ab 1. Dezember</td><td>45 € (neue Aktion)</td></tr>\n</tbody>\n</table>\n<p>Der niedrigste Preis der 30 Tage vor dem 1. Dezember beträgt <strong>48 €</strong>. Dieser Preis ist die Referenz. Die tatsächliche Ermäßigung liegt bei 3 € auf 48 €, also rund <strong>-6 %</strong>. „Statt 60 €, -25 %“ wäre irreführend.</p>\n<h3>2. Sammel-Rabatte in Prozent</h3>\n<p><strong>Sale-Preis festlegen</strong> wendet denselben Prozentsatz auf alle markierten Produkte an. Waren einige davon in den letzten 30 Tagen schon reduziert, stimmen ihr Streichpreis und ihr Prozentwert nicht. Nehmen Sie diese Produkte vorher heraus.</p>\n<h3>3. Automatische Rabatte und Gutscheine</h3>\n<p>Automatische Rabatte zeigt Wix immer im Warenkorb und an der Kasse an, auf Wunsch auch auf Produkt- und Kategorieseiten. Sobald Sie eine Ermäßigung öffentlich bewerben (Banner „20 % auf alles“, Newsletter, Prozentangabe am Produkt), sollte sich der Prozentsatz auf den niedrigsten Preis der letzten 30 Tage beziehen.</p>\n<h3>4. Der Dauer-Sale</h3>\n<p>Ein vergessener Schalter <strong>Sale-Angebot</strong> erzeugt einen dauerhaften Streichpreis, der keinem tatsächlich verlangten Preis der letzten 30 Tage entspricht. Prüfen Sie nach jeder Aktion alle reduzierten Produkte.</p>\n\n<h2>Schritt für Schritt in Wix</h2>\n<ol>\n<li><strong>Preishistorie führen:</strong> Wix zeigt keine Preishistorie pro Produkt. Exportieren Sie Ihren Katalog wöchentlich oder notieren Sie die Preise mit Datum in einer Tabelle, dazu jede Aktion mit Start- und Enddatum. So haben Sie auch Nachweise, falls ein Mitbewerber oder Verband Ihre Preise beanstandet.</li>\n<li><strong>Niedrigsten Preis ermitteln:</strong> für jedes Produkt und jede Variante mit eigenem Preis, bezogen auf die 30 Tage vor Aktionsbeginn.</li>\n<li><strong>Produkt öffnen</strong> und zum Abschnitt <strong>Preisgestaltung</strong> scrollen.</li>\n<li><strong>Preisfeld prüfen:</strong> Es muss den niedrigsten Preis der letzten 30 Tage enthalten, denn genau diesen Wert streicht Wix durch. Passen Sie es für die Dauer der Aktion an.</li>\n<li><strong>Sale-Angebot aktivieren</strong>, <strong>Aktionspreis</strong> wählen und den reduzierten Preis eintragen. Speichern.</li>\n<li><strong>Produktseite kontrollieren</strong>, auf Desktop und Smartphone: Streichpreis, Aktionspreis, Rabatt-Badge.</li>\n<li><strong>Nach der Aktion</strong> den Schalter deaktivieren und den regulären Preis wiederherstellen.</li>\n</ol>\n\n<h2>Warum sich die Sorgfalt lohnt</h2>\n<p>Falsche Streichpreise sind in Deutschland ein klassischer Anlass für Abmahnungen durch Mitbewerber oder Verbände. Eine Abmahnung bedeutet in der Regel Kosten und eine Unterlassungserklärung, auch wenn der Fehler unbeabsichtigt war. Mit einer gepflegten Preishistorie lässt sich das Risiko deutlich senken.</p>\n<p>Laufen Ihre Wix-Produkte auch über Google Shopping, muss der Aktionspreis bei Google und im Shop identisch sein. Abweichungen führen häufig zu abgelehnten Produkten; mehr dazu in unserem Artikel zur <a href=\"https://conformiteue.com/de/blog/merchant-center-falschdarstellung-sperre\">Merchant-Center-Sperre wegen Falschdarstellung</a>.</p>\n\n<h2>Checkliste vor jeder Aktion</h2>\n<ul>\n<li>Preishistorie der letzten 30 Tage für jedes Produkt und jede Variante.</li>\n<li>Preisfeld = niedrigster Preis der letzten 30 Tage.</li>\n<li>Reduzierter Preis über <strong>Aktionspreis</strong> eingetragen.</li>\n<li>Kürzlich reduzierte Produkte aus Sammel-Rabatten ausgenommen.</li>\n<li>Badges, Banner und Newsletter mit derselben Referenz berechnet.</li>\n<li>Gleicher Preis in Google Shopping und im Shop.</li>\n<li>Schalter <strong>Sale-Angebot</strong> nach Aktionsende deaktiviert.</li>\n</ul>\n<p>Streichpreise sind nur eine der Pflichten eines Online-Shops. Mit unserem <a href=\"https://audit.conformiteue.com\">kostenlosen Check</a> sehen Sie, was in Ihrem Shop fehlt. Die Regel im Detail erklärt auch unser Ratgeber <a href=\"https://conformiteue.com/de/streichpreise-omnibus-shopify\">Streichpreise nach der Omnibus-Richtlinie</a> (für Shopify geschrieben, die Rechtslage ist dieselbe) sowie unser Artikel <a href=\"https://conformiteue.com/de/blog/streichpreise-30-tage-regel-shopify\">Streichpreise in Shopify: die 30-Tage-Regel</a>.</p>\n\n<h2>Fazit</h2>\n<p>Bei Wix gilt: Der durchgestrichene Betrag muss der niedrigste Preis der letzten 30 Tage sein, und jeder Prozentrabatt muss davon ausgehen. Wix rechnet das nicht für Sie aus. Führen Sie eine einfache Preishistorie, stellen Sie das Preisfeld vor dem Aktivieren des Sale-Angebots richtig ein und seien Sie bei Sammel-Rabatten vorsichtig.</p>",
+  "faq": [
+    {
+      "q": "Berechnet Wix den niedrigsten Preis der letzten 30 Tage?",
+      "r": "Nein. Wix streicht den Wert im Preisfeld des Produkts durch, ohne ihn mit früheren Preisen abzugleichen. Sie müssen selbst prüfen, ob dieser Betrag der niedrigste Preis der 30 Tage vor der Aktion ist."
+    },
+    {
+      "q": "Welchen Preis muss ich bei einer Aktion angeben?",
+      "r": "Den niedrigsten Gesamtpreis, den Sie innerhalb der letzten 30 Tage vor der Ermäßigung gegenüber Verbrauchern verlangt haben (§ 11 Abs. 1 PAngV)."
+    },
+    {
+      "q": "Worauf bezieht sich der Rabatt in Prozent?",
+      "r": "Ebenfalls auf diesen niedrigsten Preis der letzten 30 Tage. Das hat der EuGH am 26. September 2024 im Urteil Aldi Süd (C-330/23) bestätigt."
+    },
+    {
+      "q": "Gilt die Regel auch für schrittweise Reduzierungen im Schlussverkauf?",
+      "r": "Bei einer ununterbrochenen, stufenweisen Ermäßigung darf der niedrigste Preis vor Beginn der Aktion angegeben werden (§ 11 Abs. 2 PAngV). Sie müssen die Referenz also nicht bei jeder Stufe neu berechnen."
+    },
+    {
+      "q": "Kann ich die Sammelfunktion Sale-Preis festlegen nutzen?",
+      "r": "Ja, aber sie wendet einen Prozentsatz auf das Preisfeld jedes Produkts an. Nehmen Sie Produkte, die in den letzten 30 Tagen schon reduziert waren, vorher heraus."
+    }
+  ],
+  "sources": [
+    {
+      "titre": "§ 11 Preisangabenverordnung (PAngV) – gesetze-im-internet.de",
+      "url": "https://www.gesetze-im-internet.de/pangv_2022/__11.html"
+    },
+    {
+      "titre": "Richtlinie (EU) 2019/2161 – EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32019L2161"
+    },
+    {
+      "titre": "EuGH, 26. September 2024, Aldi Süd, C-330/23 – Pressemitteilung",
+      "url": "https://curia.europa.eu/jcms/upload/docs/application/pdf/2024-09/cp240152de.pdf"
+    },
+    {
+      "titre": "Wix Stores: Sonderangebote auf Shop-Produkte anwenden – Hilfe von Wix",
+      "url": "https://support.wix.com/de/article/wix-stores-sonderangebote-auf-shop-produkte-anwenden"
+    }
+  ]
+}

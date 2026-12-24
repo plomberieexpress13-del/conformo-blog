@@ -1,0 +1,51 @@
+{
+  "slug": "wix-sale-price-30-day-rule",
+  "title": "Sale prices on Wix: how to apply the EU 30-day lowest price rule",
+  "metaTitle": "Wix 30-day lowest price rule: set compliant sale prices",
+  "description": "Wix strikes through your Price field, not your 30-day lowest price. Learn the EU rule, the Wix pitfalls and a step-by-step fix.",
+  "date": "2026-12-24",
+  "updated": "2026-12-24",
+  "category": "Strikethrough prices",
+  "keyword": "wix 30-day lowest price rule",
+  "html": "<p>On Wix, the crossed-out price you show during a sale must be the lowest price you charged in the 30 days before the reduction. Wix does not check this for you: it simply strikes through the value in the product's <strong>Price</strong> field, whatever your price history says.</p>\n<p>This rule comes from the EU Omnibus Directive and applies across the EU to every announced price reduction, seasonal sales included. Here is what the rule says, where Wix stores typically go wrong, and a step-by-step method to set compliant sale prices.</p>\n\n<h2>The 30-day rule in short</h2>\n<p>Directive (EU) 2019/2161, the Omnibus Directive, added Article 6a to Directive 98/6/EC on price indication. Any announcement of a price reduction must state the <strong>prior price</strong>: the lowest price the trader applied during a period of not less than 30 days before the reduction. Each Member State transposed it into national law, so the exact wording and exceptions can vary slightly from country to country.</p>\n<p>In its judgment of 26 September 2024 (case C-330/23, Aldi Süd), the Court of Justice of the EU added that a reduction shown as a percentage must be calculated on that prior price. A \"-30%\" badge based on a higher price is misleading, even if the crossed-out amount itself is correct.</p>\n<p>The directive also lets Member States set specific rules for goods that deteriorate quickly, for products on the market for less than 30 days, and for progressive reductions within one sales campaign, where the reference can stay the price before the first reduction.</p>\n\n<h2>How Wix shows a sale price</h2>\n<p>In Wix Stores, a sale is set per product in the <strong>Pricing</strong> section with the <strong>On sale</strong> toggle. You then choose one of three options:</p>\n<ul>\n<li><strong>Percentage discount</strong>;</li>\n<li><strong>Amount discount</strong>;</li>\n<li><strong>Sale price</strong>, where you type the reduced price directly.</li>\n</ul>\n<p>According to Wix's help center, the original price then appears crossed out next to the discounted price. That \"original price\" is simply the product's <strong>Price</strong> field. Wix does not compare it with any price history.</p>\n<p>You can also discount several products at once: select them in the product list, click <strong>More Actions</strong>, then <strong>Set sale price</strong>. Only a percentage is possible here, and it applies to each product's Price field, not to its lowest price of the last 30 days.</p>\n\n<h2>Four common mistakes on Wix</h2>\n<h3>1. Crossing out the \"usual\" price</h3>\n<p>A throw normally sells for €60. You sold it for €48 for one week in November, then went back to €60. On 1 December you drop it to €45.</p>\n<table>\n<thead><tr><th>Period</th><th>Displayed price</th></tr></thead>\n<tbody>\n<tr><td>1–14 November</td><td>€60</td></tr>\n<tr><td>15–21 November</td><td>€48 (short promotion)</td></tr>\n<tr><td>22–30 November</td><td>€60</td></tr>\n<tr><td>From 1 December</td><td>€45 (new sale)</td></tr>\n</tbody>\n</table>\n<p>The lowest price in the 30 days before 1 December is <strong>€48</strong>. That is the price to cross out. The real reduction is €3 on €48, about <strong>-6%</strong>. Showing \"€60, -25%\" would be misleading.</p>\n<h3>2. Bulk percentage discounts</h3>\n<p><strong>Set sale price</strong> is handy for category-wide sales, but it applies the same percentage to every product's Price field. Products that were already discounted in the last 30 days end up with a wrong reference price. Handle them separately.</p>\n<h3>3. Automatic discounts and coupons</h3>\n<p>Wix also offers automatic discounts and coupons. Automatic discounts always show in the cart and at checkout, and can also be displayed on product pages and category pages. Once you publicly announce a reduction (a percentage on the product page, a \"20% off everything\" banner, a promotional email), apply the same check to be safe: the percentage should be based on the lowest price of the last 30 days.</p>\n<h3>4. A sale that never ends</h3>\n<p>An <strong>On sale</strong> toggle left on after the sale creates a permanent crossed-out price that matches no price actually charged in the previous 30 days. Review your discounted products at the end of every campaign.</p>\n\n<h2>Step-by-step method on Wix</h2>\n<ol>\n<li><strong>Keep a price history.</strong> Wix shows no per-product price history. Export your catalog or copy your prices into a spreadsheet once a week, with the date, and log every promotion (product, price, start and end dates). This also gives you evidence if an authority asks.</li>\n<li><strong>Find the lowest price of the last 30 days</strong> for each product and each variant with its own price.</li>\n<li><strong>Open the product</strong> in your Wix dashboard and scroll to <strong>Pricing</strong>.</li>\n<li><strong>Check the Price field.</strong> It must hold the lowest price of the last 30 days, because that is the amount Wix will cross out. Adjust it for the duration of the sale if needed.</li>\n<li><strong>Turn on On sale</strong>, choose <strong>Sale price</strong> and type the reduced price.</li>\n<li><strong>Save</strong>, then check the live product page on desktop and mobile: crossed-out amount, sale price and any discount badge.</li>\n<li><strong>After the sale</strong>, turn off On sale and restore your regular price.</li>\n</ol>\n<p>If your Wix products also appear in Google Shopping, keep the sale price identical in Google and on the page: price mismatches are a frequent reason for disapproved products, and repeated issues can escalate (see <a href=\"https://conformiteue.com/en/blog/merchant-center-suspended-misrepresentation\">our guide to Merchant Center misrepresentation suspensions</a>).</p>\n\n<h2>Special cases</h2>\n<p><strong>New products.</strong> If a product has never been sold at another price, there is no prior price to cross out. Present a launch price instead.</p>\n<p><strong>Several markdowns in one sale.</strong> Where your country applies the progressive-reduction exception, keep the price applied before the first markdown as the reference: leave the Price field unchanged and only change the sale price.</p>\n<p><strong>Black Friday after a November cut.</strong> A price cut made a few weeks before Black Friday counts within the 30 days. Your Black Friday reference must start from that lower price.</p>\n\n<h2>Checklist before launching a sale on Wix</h2>\n<ul>\n<li>30-day price history recorded for each product and variant.</li>\n<li>Price field equal to the lowest price of the last 30 days.</li>\n<li>Reduced price entered with <strong>Sale price</strong>.</li>\n<li>Recently discounted products excluded from bulk percentage discounts.</li>\n<li>Badges, banners and emails based on the same reference price.</li>\n<li>Same price in Google Shopping and on the product page.</li>\n<li>On sale toggles turned off when the campaign ends.</li>\n</ul>\n<p>Crossed-out prices are only one of the EU rules for online stores. Run our <a href=\"https://audit.conformiteue.com\">free audit</a> to see what your store is missing, read our guide to <a href=\"https://conformiteue.com/en/omnibus-strikethrough-prices-shopify\">Omnibus strikethrough prices</a> (written for Shopify, but the rule is the same) and our overview of <a href=\"https://conformiteue.com/en/eu-ecommerce-penalties\">EU e-commerce penalties</a>.</p>\n\n<h2>Conclusion</h2>\n<p>On Wix, a compliant crossed-out price comes down to one idea: the struck-through amount must be your lowest price of the last 30 days, and any percentage must be calculated on it. Wix does not do this calculation. Keep a simple price history, set the Price field before turning on On sale, and be careful with bulk percentage discounts.</p>",
+  "faq": [
+    {
+      "q": "Does Wix calculate the lowest price of the last 30 days?",
+      "r": "No. Wix crosses out the product's Price field without comparing it with your past prices. You need to check that this amount is the lowest price charged in the 30 days before the sale."
+    },
+    {
+      "q": "Which price should I cross out during a sale?",
+      "r": "The lowest price you applied to all consumers during the 30 days before the reduction started. It is not necessarily your usual price."
+    },
+    {
+      "q": "What is the discount percentage calculated on?",
+      "r": "On that same lowest price of the last 30 days, as the Court of Justice of the EU confirmed in the Aldi Süd judgment of 26 September 2024 (case C-330/23)."
+    },
+    {
+      "q": "Can I use the bulk Set sale price action?",
+      "r": "Yes, but it applies a percentage to each product's Price field. Exclude products already discounted in the last 30 days and handle them one by one."
+    },
+    {
+      "q": "What about a product launched less than 30 days ago?",
+      "r": "If it has never been sold at another price, there is no prior price to cross out. Present a launch price instead of a reduction."
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Directive (EU) 2019/2161 (Omnibus) – EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32019L2161"
+    },
+    {
+      "titre": "CJEU, 26 September 2024, Aldi Süd, C-330/23 – press release",
+      "url": "https://curia.europa.eu/jcms/upload/docs/application/pdf/2024-09/cp240152en.pdf"
+    },
+    {
+      "titre": "Wix Stores: Applying Sale Prices to Store Products – Wix Help Center",
+      "url": "https://support.wix.com/en/article/wix-stores-applying-sale-prices-to-store-products"
+    },
+    {
+      "titre": "Wix Stores: Managing Pricing Settings – Wix Help Center",
+      "url": "https://support.wix.com/en/article/wix-stores-managing-product-pricing"
+    }
+  ]
+}

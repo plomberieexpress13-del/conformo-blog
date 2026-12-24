@@ -1,6 +1,13 @@
 {
   "articles": [
     {
+      "slug": "wix-sale-price-30-day-rule",
+      "title": "Sale prices on Wix: how to apply the EU 30-day lowest price rule",
+      "description": "Wix strikes through your Price field, not your 30-day lowest price. Learn the EU rule, the Wix pitfalls and a step-by-step fix.",
+      "date": "2026-12-24",
+      "category": "Strikethrough prices"
+    },
+    {
       "slug": "merchant-center-website-needs-improvement",
       "title": "Merchant Center \"Website needs improvement\": what it means and how to fix it",
       "description": "\"Website needs improvement\" in Merchant Center? The 3 things Google checks, a fix checklist for Shopify, PrestaShop and WooCommerce, and the review steps.",
