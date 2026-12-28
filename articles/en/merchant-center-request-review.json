@@ -1,0 +1,59 @@
+{
+  "slug": "merchant-center-request-review",
+  "title": "Merchant Center request review: how to appeal a suspension (with template)",
+  "metaTitle": "Merchant Center request review: appeal steps + template",
+  "description": "Merchant Center account suspended? The official steps to request a review, timelines, cool-down rules, a checklist and an appeal template.",
+  "date": "2026-12-28",
+  "updated": "2026-12-28",
+  "category": "Guides",
+  "keyword": "merchant center request review",
+  "html": "<p>To request a review of a suspended Merchant Center account, fix every issue first, then go to <strong>Products &gt; Needs attention</strong>, choose <strong>I fixed the issue</strong> (or <strong>I disagree with the issue</strong>) and select <strong>Request review</strong>. Google says account reviews take around seven business days, and each failed review can lengthen the cool-down before you can try again.</p>\n<p>The button is easy. Knowing when to press it, what to prepare and what to write is the hard part. This guide covers the official steps, the limits that catch merchants out, and an appeal template you can adapt, whether you sell on Shopify, WooCommerce or PrestaShop.</p>\n\n<h2>Account-level vs product-level reviews</h2>\n<p>Merchant Center has two kinds of issues, and two kinds of review:</p>\n<ul>\n<li><strong>Account-level (setup and policy) issues</strong> block your whole store: for example a <a href=\"https://conformiteue.com/en/blog/merchant-center-suspended-misrepresentation\">misrepresentation suspension</a> or <a href=\"https://conformiteue.com/en/blog/merchant-center-website-needs-improvement\">\"Website needs improvement\"</a>.</li>\n<li><strong>Product-level issues</strong> only affect specific items, such as a price mismatch or missing data.</li>\n</ul>\n<p>This article focuses on the first case: a suspended account.</p>\n\n<h2>Before you press the button</h2>\n<p>Fixing issues does not trigger a review automatically, and Shopify's help notes that when several account issues exist, all of them must be resolved before you request a review. Check these conditions from Google's own help pages:</p>\n<ul>\n<li><strong>Verification is complete.</strong> The <em>Needs attention</em> tab may ask for a government-issued ID or business documents. For suspensions, this comes before any review.</li>\n<li><strong>Your product data source is not empty.</strong> If you deleted everything, add at least one product under <em>All products</em>.</li>\n<li><strong>Your store is transparent.</strong> Address, phone and email are visible on the site and match Merchant Center. Return and shipping policies are clear. Prices, availability and attributes in your feed exactly match your store.</li>\n</ul>\n\n<h2>How to request a review, step by step</h2>\n<h3>Suspended account</h3>\n<ol>\n<li>In Merchant Center, open <strong>Products</strong>, then the <strong>Needs attention</strong> tab.</li>\n<li>Select <strong>View setup and policy issues</strong> (some issues also show in a banner at the top).</li>\n<li>For each issue, choose <strong>I fixed the issue</strong> or <strong>I disagree with the issue</strong>.</li>\n<li>Select <strong>Request review</strong>.</li>\n</ol>\n<p>The status moves to <em>Review requested</em>, then <em>Under review</em>. Google emails you when the review is requested and when it is complete. A failed review shows <em>Review not approved</em>.</p>\n<h3>Disapproved product</h3>\n<p>In <em>Needs attention</em>, find the product and select <strong>Fix</strong> under \"Status\", then choose <strong>Request website check</strong> or <strong>I disagree with the issue</strong>.</p>\n<h3>Fixed or disagree?</h3>\n<p>Google warns you may have <strong>only one chance to disagree</strong> with an issue. Use it only when you are sure Google got it wrong and you have evidence; you may be asked for an appeal reason or documents. If you changed your store, choose \"I fixed the issue\".</p>\n\n<h2>Timelines, limits and cool-down</h2>\n<table>\n<thead><tr><th>Situation</th><th>What Google says</th></tr></thead>\n<tbody>\n<tr><td>Account-level review</td><td>Around 7 business days (3–7 in Google's help for Shopify users); some take longer</td></tr>\n<tr><td>Disagree appeal</td><td>Up to 7 business days; possibly one chance only</td></tr>\n<tr><td>Approved products</td><td>Can show on Google within 24 hours</td></tr>\n<tr><td>Warning period (7 or 28 days)</td><td>One exceptional review can be requested</td></tr>\n<tr><td>Issues remain after the second request</td><td>A one-week cool-down may begin</td></tr>\n<tr><td>Repeated failures</td><td>The cool-down may increase each time</td></tr>\n</tbody>\n</table>\n<p>During a cool-down the review button is greyed out and the account stays suspended. Google support cannot shorten or bypass it. For egregious violations, Google can suspend an account immediately, without a warning period.</p>\n\n<h2>Pre-review checklist</h2>\n<ul>\n<li>☐ Every issue in <em>Needs attention</em> is handled, not just the first one.</li>\n<li>☐ Account verification is done, if requested.</li>\n<li>☐ Business name, address, phone and email are identical on the site, in your legal notice and in Merchant Center.</li>\n<li>☐ Contact and legal pages are linked from the footer of every page.</li>\n<li>☐ The return policy states the time limit, conditions and who pays return shipping.</li>\n<li>☐ Shipping costs and times appear before checkout and match Merchant Center.</li>\n<li>☐ Feed prices and availability match product pages.</li>\n<li>☐ No template text, broken links or empty pages.</li>\n<li>☐ Checkout works through to payment.</li>\n<li>☐ No exaggerated claims, fake timers or fake reviews.</li>\n<li>☐ Brand authorisations or supplier invoices ready if you resell brands.</li>\n</ul>\n<p>Run the <a href=\"https://conformiteue.com/en/google-shopping-scan\">free Google Shopping scan</a> to check your store the way Merchant Center does and get a protection score out of 100 with the fixes to make.</p>\n\n<h2>Platform notes</h2>\n<p><strong>Shopify:</strong> policies live in <em>Settings &gt; Policies</em>. If you use the Google &amp; YouTube app, Google's help says you can also request a review from <em>Sales channels &gt; Google &amp; YouTube &gt; Settings</em>, then <em>Request review</em> under your Google account. <strong>WooCommerce:</strong> store address is in <em>WooCommerce &gt; Settings &gt; General</em>; check that shipping synced by Google for WooCommerce matches your site. <strong>PrestaShop:</strong> contact details are in <em>Shop Parameters &gt; Contact</em>, legal pages in <em>Design &gt; Pages</em>; remove demo links from your theme footer. On WooCommerce and PrestaShop, request the review in Merchant Center.</p>\n\n<h2>Appeal template</h2>\n<p>Depending on the issue, Merchant Center may offer a text field or a document upload (especially when you disagree). If there is no free-text field, use this as your internal record. Only state what you actually did.</p>\n<blockquote>\n<p>Hello,</p>\n<p>Our account [ID] was suspended for [reason, e.g. \"Misrepresentation\"]. We reviewed the relevant policies and made these changes on [store URL]:</p>\n<p>1. Business identity: new Contact page ([URL]) and legal notice ([URL]) showing [company name], [address], [phone], [email], identical to our Merchant Center details.<br>2. Returns: updated return policy ([URL]) with a [X]-day window, conditions and return costs.<br>3. Shipping: shipping page ([URL]) with costs and times matching our Merchant Center shipping settings.<br>4. Product data: prices and availability checked for [number] products; the feed now matches our product pages.<br>5. Content: removed template text, broken links and the claim [example].</p>\n<p>We can provide further documents (proof of address, supplier invoices) on request.</p>\n<p>Kind regards,<br>[Name], [role], [company]</p>\n</blockquote>\n\n<h2>Mistakes that sink a review</h2>\n<ul>\n<li>Requesting a review \"just to see\": failures can lengthen the cool-down.</li>\n<li>Fixing one issue when several are listed.</li>\n<li>Editing the feed when the problem is the website.</li>\n<li>Disagreeing without evidence.</li>\n<li>Opening a new Merchant Center account to get around the suspension: Google's \"Circumventing systems\" rules prohibit it.</li>\n<li>Trusting anyone who \"guarantees\" reinstatement. Google alone decides.</li>\n</ul>\n\n<h2>Conclusion</h2>\n<p>A successful review is prepared before you click: verification done, identical business details everywhere, clear return and shipping policies, a feed that matches the store. Then one request with a factual message. Start with the <a href=\"https://conformiteue.com/en/google-shopping-scan\">free Google Shopping scan</a> and read our <a href=\"https://conformiteue.com/en/google-shopping-shield\">Google Shopping Shield guide</a>.</p>",
+  "faq": [
+    {
+      "q": "How do I request a review in Google Merchant Center?",
+      "r": "Fix every issue first. Then go to Products, Needs attention, View setup and policy issues, choose I fixed the issue or I disagree with the issue, and select Request review."
+    },
+    {
+      "q": "How long does a Merchant Center account review take?",
+      "r": "Google says account-level reviews take around seven business days, sometimes longer. You get an email when it is complete. Approved products can show on Google within 24 hours."
+    },
+    {
+      "q": "How many times can I request a review?",
+      "r": "Review requests can be limited. If issues remain after the second request, a one-week cool-down may begin, and it may increase after each unsuccessful review. You may have only one chance to disagree with an issue."
+    },
+    {
+      "q": "Why is the Request review button greyed out?",
+      "r": "Usually a cool-down period is running; its end date is shown in the Needs attention tab and Google support cannot shorten it. The button can also be unavailable if account verification is incomplete or your product data source is empty."
+    },
+    {
+      "q": "Can I open a new Merchant Center account after a suspension?",
+      "r": "No. Google's Circumventing systems rules prohibit creating new accounts to re-enter after a suspension, and this can lead to suspension without warning. Fix the store and request a review of the existing account."
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Google Merchant Center Help – Request a review of your issues",
+      "url": "https://support.google.com/merchants/answer/13585221?hl=en"
+    },
+    {
+      "titre": "Google Merchant Center Help – Fix Merchant Center policy warnings and issues",
+      "url": "https://support.google.com/merchants/answer/13693195?hl=en"
+    },
+    {
+      "titre": "Google Merchant Center Help – Abuse of the network (Circumventing systems)",
+      "url": "https://support.google.com/merchants/answer/6150118?hl=en"
+    },
+    {
+      "titre": "Google Merchant Center Help – Misrepresentation",
+      "url": "https://support.google.com/merchants/answer/6150127?hl=en"
+    },
+    {
+      "titre": "Shopify Help Center – Google product disapprovals and warnings",
+      "url": "https://help.shopify.com/en/manual/online-sales-channels/google/getting-setup/product-disapprovals-warnings"
+    },
+    {
+      "titre": "WooCommerce – Google for WooCommerce requirements",
+      "url": "https://woocommerce.com/document/google-for-woocommerce/get-started/requirements/"
+    }
+  ]
+}
