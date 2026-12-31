@@ -1,0 +1,59 @@
+{
+  "slug": "merchant-center-products-under-review",
+  "title": "Merchant Center products stuck \"Under review\": how long and what to check",
+  "metaTitle": "Merchant Center products under review: how long?",
+  "description": "Products stuck under review in Google Merchant Center? Official timings, the real causes and a checklist for Shopify, PrestaShop and WooCommerce.",
+  "date": "2026-12-31",
+  "updated": "2026-12-31",
+  "category": "Guides",
+  "keyword": "merchant center products under review",
+  "html": "<p>In Google Merchant Center, \"Under review\" means Google is still checking a product before it can show. Google's own help says reviews <strong>typically take up to 3–5 business days</strong> for Shopping ads and free listings. If it takes longer, check your website, contact details and product data, then request a review.</p>\n<p>A few days of waiting is normal. Two weeks with no change usually points to a problem Google has not named yet. Here is what the status means, why it drags on, and what to check on Shopify, PrestaShop and WooCommerce.</p>\n\n<h2>The five product statuses</h2>\n<p>Go to <strong>Products</strong> in the left menu of Merchant Center, then the <strong>All products</strong> tab.</p>\n<table>\n<thead><tr><th>Status</th><th>Meaning (per Google)</th><th>What to do</th></tr></thead>\n<tbody>\n<tr><td><strong>Under review</strong></td><td>Google is reviewing the product. Typically up to 3–5 business days.</td><td>Wait, then check your store if it runs longer.</td></tr>\n<tr><td><strong>Processing</strong></td><td>Google is applying an update, which may take up to 15 minutes.</td><td>Nothing.</td></tr>\n<tr><td><strong>Approved</strong></td><td>Review complete; the product is showing on Google.</td><td>Nothing.</td></tr>\n<tr><td><strong>Limited</strong></td><td>Showing only in some countries or for some marketing methods.</td><td>Check the \"Needs attention\" tab.</td></tr>\n<tr><td><strong>Not approved</strong></td><td>Can't show because of a policy or data quality disapproval.</td><td>Fix the listed issue.</td></tr>\n</tbody>\n</table>\n\n<h2>How long does the review take?</h2>\n<ul>\n<li><strong>Google Merchant Center</strong>: typically up to 3–5 business days for Shopping ads and free listings.</li>\n<li><strong>Shopify</strong> (Google &amp; YouTube channel): Google reviews new products within 3–5 business days after the initial sync.</li>\n<li><strong>WooCommerce</strong> (Google for WooCommerce): the first review usually takes 3 to 5 days, with products shown as \"Pending\". Later changes can take up to 2 days to show on Google.</li>\n</ul>\n<p>Once approved, products can appear across Google within 24 hours. These are typical timings, not guarantees.</p>\n\n<h2>Why products get stuck under review</h2>\n<ul>\n<li><strong>Initial review</strong>: your Merchant Center account is new, or you are uploading product data for the first time. Google checks your website too, and may end with an account-level issue such as <a href=\"https://conformiteue.com/en/blog/merchant-center-website-needs-improvement\">\"Website needs improvement\"</a>.</li>\n<li><strong>Pending image crawl</strong>: no action needed. The image appears once Google fetches it. Just make sure the image URL opens and is not blocked.</li>\n<li><strong>Store or data issues</strong>: Google advises checking that your website content, contact information and product data comply with its policies: missing or inconsistent address, phone or email, vague return or shipping policies, prices that differ between feed and product page, dead pages.</li>\n<li><strong>Broken sync</strong>: the product never really reached Google, or its updates stopped flowing.</li>\n</ul>\n\n<h2>Checklist before you nudge Google</h2>\n<p>Google's onboarding checklist for Merchant Center is a good test:</p>\n<ol>\n<li>A verifiable street address that matches your business registration, identical on the homepage and contact page.</li>\n<li>Your full legal business name. For EU businesses, Google asks that official tax identifiers (VAT or company registration number) are clearly visible in the footer.</li>\n<li>An active phone number and an email address on your store's domain.</li>\n<li>Any conditions that affect the purchase shown before checkout.</li>\n<li>Clear return and shipping policies that match your Merchant Center settings.</li>\n<li>Complete product pages: title, description, clean images, price and availability identical to the feed.</li>\n</ol>\n<p>The <a href=\"https://conformiteue.com/en/google-shopping-scan\">free Google Shopping scan</a> checks these points on your store and gives you a protection score out of 100 with the fixes to make.</p>\n\n<h2>Platform checks</h2>\n<h3>Shopify</h3>\n<p>Product status is shown in the <strong>Google &amp; YouTube</strong> channel. For one product: <strong>Products</strong>, open it, then click <strong>Google</strong> under <strong>Sales channels</strong>. The product must be available on both Online Store and Google &amp; YouTube, with a detailed description, at least one image without text, logos, watermarks or promo badges, a GTIN (or brand and MPN) and a title that is not all caps.</p>\n<h3>PrestaShop (PrestaShop Marketing with Google)</h3>\n<p>The module checks your catalogue before sending it: products missing an image, price, name, identifier, description or link are not sent to Google. Sync starts when you submit the feed settings and the feed updates four times a day. PrestaShop notes that its interface may not distinguish approved from limited products, so confirm the real status in Merchant Center.</p>\n<h3>WooCommerce (Google for WooCommerce)</h3>\n<p>Fix anything listed under <strong>Issues to resolve</strong>. If sync seems stuck, go to <strong>WooCommerce &gt; Status &gt; Scheduled Actions</strong> and search for \"gla\". If many tasks are pending or past due, ask your host to check that WP-Cron is running.</p>\n\n<h2>Requesting a review</h2>\n<p>If the review takes longer than expected, Google says you can submit a review request through Merchant Center. Fix everything first, then go to <strong>Products &gt; Needs attention</strong> and click <strong>Request review</strong>. The button may stay inactive until merchant verification is complete and at least one product is in your data source. A review can take up to 7 business days, and failed attempts can trigger a cool-down that may increase each time. Our guide to the <a href=\"https://conformiteue.com/en/blog/merchant-center-request-review\">Merchant Center review request</a> has the steps and a template.</p>\n\n<h2>Mistakes that make it longer</h2>\n<ul>\n<li>Deleting and re-uploading products to \"restart\" the review.</li>\n<li>Editing the feed when the problem is the website.</li>\n<li>Requesting a review before everything is fixed.</li>\n<li>Opening a second Merchant Center account: Google prohibits circumventing its systems.</li>\n<li>Trusting anyone who \"guarantees\" approval. Google alone decides.</li>\n</ul>\n\n<h2>Conclusion</h2>\n<p>\"Under review\" for a few days is normal. Beyond 3–5 business days, don't resend your catalogue: check contact details, policies, product pages and sync, then request one review with a clean store. Conformo's <a href=\"https://conformiteue.com/en/google-shopping-shield\">Google Shopping Shield</a> checks 12 points the way Merchant Center does; on Shopify it is part of <a href=\"https://apps.shopify.com/conformite-ue\">the Conformo app on the Shopify App Store</a>. Start with the <a href=\"https://conformiteue.com/en/google-shopping-scan\">free Google Shopping scan</a>.</p>",
+  "faq": [
+    {
+      "q": "How long do Merchant Center products stay under review?",
+      "r": "Google's help says reviews typically take up to 3 to 5 business days for Shopping ads and free listings. Shopify and WooCommerce give the same range for the first review. These are typical timings, not guarantees."
+    },
+    {
+      "q": "Why are my products still under review after a week?",
+      "r": "Common causes are an initial account review, images not yet crawled, website issues (contact details, return or shipping policies, product data) or a broken sync. Check these, then request a review in Merchant Center."
+    },
+    {
+      "q": "Should I delete and re-upload products to speed up the review?",
+      "r": "No. It fixes nothing and can restart the wait. Fix the store and data, then request a review once."
+    },
+    {
+      "q": "When will approved products show on Google?",
+      "r": "Google says approved products can show across Google within 24 hours."
+    },
+    {
+      "q": "Can Conformo guarantee approval?",
+      "r": "No. Google alone decides. The Google Shopping Shield checks 12 points of your store and explains the fixes so your store is ready for review."
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Google Merchant Center Help – Check product visibility and status",
+      "url": "https://support.google.com/merchants/answer/160491?hl=en"
+    },
+    {
+      "titre": "Google Merchant Center Help – Request a review of your issues",
+      "url": "https://support.google.com/merchants/answer/13585221?hl=en"
+    },
+    {
+      "titre": "Google Merchant Center Help – Prepare your business for Merchant Center onboarding and reviews",
+      "url": "https://support.google.com/merchants/answer/16497298"
+    },
+    {
+      "titre": "Shopify Help – Syncing your products",
+      "url": "https://help.shopify.com/en/manual/online-sales-channels/marketplaces/google/getting-setup/syncing-products"
+    },
+    {
+      "titre": "WooCommerce – Google reviews and approvals",
+      "url": "https://woocommerce.com/document/google-for-woocommerce/get-started/google-reviews-and-approvals/"
+    },
+    {
+      "titre": "PrestaShop Help Center – Are your feeds verified before synchronization?",
+      "url": "https://help-center.prestashop.com/hc/en-us/articles/17529680474898--Are-your-feeds-verified-before-synchronization"
+    }
+  ]
+}

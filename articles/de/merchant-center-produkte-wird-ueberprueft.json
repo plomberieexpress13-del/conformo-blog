@@ -1,0 +1,63 @@
+{
+  "slug": "merchant-center-produkte-wird-ueberprueft",
+  "title": "Merchant Center: Produkte hängen bei „Wird überprüft“ – wie lange und was prüfen?",
+  "metaTitle": "Merchant Center „Wird überprüft“: Dauer und Lösungen",
+  "description": "Produkte im Google Merchant Center hängen bei „Wird überprüft“? Offizielle Richtwerte, echte Ursachen und Checkliste für Shopify, PrestaShop, WooCommerce.",
+  "date": "2026-12-31",
+  "updated": "2026-12-31",
+  "category": "Ratgeber",
+  "keyword": "merchant center wird überprüft",
+  "html": "<p>Steht ein Produkt im Google Merchant Center auf „Wird überprüft“, prüft Google es noch, bevor es angezeigt wird. Laut der englischsprachigen Google-Hilfe dauert die Überprüfung für Shopping-Anzeigen und kostenlose Einträge <strong>in der Regel bis zu 3–5 Werktage</strong>. Dauert es länger, sollten Sie Website, Kontaktdaten und Produktdaten prüfen und dann eine Überprüfung beantragen.</p>\n<p>Ein paar Tage Wartezeit sind normal. Zwei Wochen ohne Bewegung deuten meist auf ein Problem hin, das Google noch nicht benannt hat. Hier erfahren Sie, was der Status bedeutet und was Sie bei Shopify, PrestaShop und WooCommerce prüfen sollten.</p>\n\n<h2>Die Produktstatus im Überblick</h2>\n<p>Wählen Sie im Merchant Center links <strong>Produkte</strong> und dann den Tab <strong>Alle Produkte</strong>.</p>\n<table>\n<thead><tr><th>Status</th><th>Bedeutung</th><th>Was tun?</th></tr></thead>\n<tbody>\n<tr><td><strong>Wird überprüft</strong></td><td>Google prüft das Produkt, meist bis zu 3–5 Werktage.</td><td>Abwarten, danach den Shop prüfen.</td></tr>\n<tr><td><strong>Genehmigt</strong></td><td>Prüfung abgeschlossen, das Produkt wird auf Google angezeigt.</td><td>Nichts.</td></tr>\n<tr><td><strong>Eingeschränkt</strong></td><td>Anzeige nur in bestimmten Ländern oder für bestimmte Marketingmethoden.</td><td>Tab mit den zu prüfenden Problemen ansehen.</td></tr>\n<tr><td><strong>Nicht genehmigt</strong></td><td>Keine Anzeige wegen Richtlinien- oder Datenqualitätsproblemen.</td><td>Angegebenes Problem beheben.</td></tr>\n</tbody>\n</table>\n<p>Daneben gibt es einen kurzen Verarbeitungsstatus („Processing“): Google übernimmt eine Änderung, was bis zu 15 Minuten dauern kann.</p>\n\n<h2>Wie lange dauert die Überprüfung?</h2>\n<ul>\n<li><strong>Google Merchant Center</strong>: in der Regel bis zu 3–5 Werktage für Shopping-Anzeigen und kostenlose Einträge.</li>\n<li><strong>Shopify</strong> (Kanal Google &amp; YouTube): Google prüft neue Produkte innerhalb von 3–5 Werktagen nach der ersten Synchronisierung.</li>\n<li><strong>WooCommerce</strong> (Google for WooCommerce): die erste Prüfung dauert meist 3 bis 5 Tage; Änderungen können danach bis zu 2 Tage brauchen.</li>\n</ul>\n<p>Genehmigte Produkte können laut Google innerhalb von 24 Stunden erscheinen. Das sind Richtwerte, keine Zusagen.</p>\n\n<h2>Warum Produkte in der Überprüfung hängen bleiben</h2>\n<ul>\n<li><strong>Erstprüfung</strong>: Das Konto ist neu oder Sie laden zum ersten Mal Produktdaten hoch. Google prüft dann auch die Website und kann mit einem Kontoproblem enden, etwa <a href=\"https://conformiteue.com/de/blog/merchant-center-website-sollte-verbessert-werden\">„Website sollte verbessert werden“</a>.</li>\n<li><strong>Bilder noch nicht abgerufen</strong>: Hier müssen Sie nichts tun. Prüfen Sie nur, ob sich die Bild-URL öffnen lässt.</li>\n<li><strong>Probleme mit Shop oder Daten</strong>: Google rät zu prüfen, ob Website-Inhalte, Kontaktdaten und Produktdaten den Richtlinien entsprechen. Typisch sind fehlende oder abweichende Anschrift, Telefonnummer oder E-Mail, unklare Rückgabe- oder Versandbedingungen und Preise, die im Feed anders sind als im Shop.</li>\n<li><strong>Synchronisierung defekt</strong>: Das Produkt ist nie wirklich bei Google angekommen.</li>\n</ul>\n\n<h2>Checkliste vor dem nächsten Schritt</h2>\n<ol>\n<li>Eine überprüfbare Geschäftsadresse, die genau zur Registrierung passt, identisch auf Startseite und Kontaktseite. In Deutschland gehört sie ohnehin ins Impressum nach § 5 DDG.</li>\n<li>Der vollständige rechtliche Firmenname. Für Unternehmen in der EU verlangt Google, dass offizielle Kennungen (USt-IdNr. oder Registernummer) gut sichtbar im Footer stehen.</li>\n<li>Eine erreichbare Telefonnummer und eine E-Mail-Adresse auf der Shop-Domain.</li>\n<li>Alle kaufrelevanten Bedingungen vor dem Checkout sichtbar.</li>\n<li>Klare Rückgabe- und Versandbedingungen, passend zu den Einstellungen im Merchant Center.</li>\n<li>Vollständige Produktseiten: Titel, Beschreibung, Bilder ohne Werbeaufdrucke, Preis und Verfügbarkeit wie im Feed.</li>\n</ol>\n<p>Der <a href=\"https://conformiteue.com/de/google-shopping-check\">kostenlose Google-Shopping-Check</a> prüft diese Punkte in Ihrem Shop und zeigt einen Schutz-Score von 0 bis 100 mit den nötigen Korrekturen.</p>\n\n<h2>Prüfpunkte je Plattform</h2>\n<h3>Shopify</h3>\n<p>Den Status sehen Sie im Kanal <strong>Google &amp; YouTube</strong>, für ein einzelnes Produkt unter <strong>Produkte</strong> im Bereich <strong>Vertriebskanäle</strong> über <strong>Google</strong>. Das Produkt muss im Onlineshop und in Google &amp; YouTube verfügbar sein und braucht eine ausführliche Beschreibung, mindestens ein Bild ohne Text, Logo oder Wasserzeichen, eine GTIN (oder Marke und MPN) und einen Titel, der nicht nur aus Großbuchstaben besteht.</p>\n<h3>PrestaShop (PrestaShop Marketing with Google)</h3>\n<p>Das Modul prüft den Katalog vor dem Versand: Produkte ohne Bild, Preis, Name, Kennung, Beschreibung oder Link werden nicht an Google gesendet. Der Feed wird viermal täglich aktualisiert. Prüfen Sie den tatsächlichen Status im Merchant Center, da das Modul eingeschränkte Produkte nicht immer getrennt anzeigt.</p>\n<h3>WooCommerce (Google for WooCommerce)</h3>\n<p>Beheben Sie alles unter <strong>Issues to resolve</strong>. Hängt die Synchronisierung, suchen Sie unter <strong>WooCommerce &gt; Status &gt; Geplante Aktionen</strong> nach „gla“. Sind viele Aufgaben überfällig, sollte Ihr Hoster prüfen, ob WP-Cron läuft.</p>\n\n<h2>Überprüfung beantragen</h2>\n<p>Dauert die Prüfung länger als erwartet, können Sie laut Google im Merchant Center eine Überprüfung beantragen. Beheben Sie vorher alle Probleme. Die Schaltfläche ist eventuell erst aktiv, wenn die Händlerbestätigung abgeschlossen ist und mindestens ein Produkt in der Datenquelle liegt. Eine Prüfung kann bis zu 7 Werktage dauern; nach erfolglosen Versuchen kann eine Wartezeit folgen, die sich verlängern kann. Details und eine Vorlage finden Sie in unserem Artikel <a href=\"https://conformiteue.com/de/blog/merchant-center-ueberpruefung-beantragen\">Merchant Center: Überprüfung beantragen</a>.</p>\n\n<h2>Fehler, die die Wartezeit verlängern</h2>\n<ul>\n<li>Produkte löschen und neu hochladen, um die Prüfung „neu zu starten“.</li>\n<li>Nur den Feed ändern, obwohl die Website das Problem ist.</li>\n<li>Eine Überprüfung beantragen, bevor alles behoben ist.</li>\n<li>Ein zweites Merchant Center-Konto eröffnen: Google verbietet die Umgehung seiner Systeme.</li>\n<li>Anbietern glauben, die eine Freischaltung „garantieren“. Die Entscheidung trifft allein Google.</li>\n</ul>\n<p>Unvollständige Pflichtangaben im Shop sind übrigens nicht nur für Google ein Problem: Ein fehlerhaftes Impressum kann in Deutschland auch eine Abmahnung durch Mitbewerber oder Verbände nach sich ziehen.</p>\n\n<h2>Fazit</h2>\n<p>Ein paar Tage „Wird überprüft“ sind normal. Nach mehr als 3–5 Werktagen sollten Sie den Katalog nicht erneut senden, sondern Kontaktdaten, Richtlinien, Produktseiten und Synchronisierung prüfen und dann einmal eine Überprüfung beantragen. Der <a href=\"https://conformiteue.com/de/google-shopping-schutz\">Google-Shopping-Schutz</a> von Conformo prüft 12 Punkte wie das Merchant Center; für Shopify ist er Teil der <a href=\"https://apps.shopify.com/conformite-ue\">Conformo-App im Shopify App Store</a>. Starten Sie mit dem <a href=\"https://conformiteue.com/de/google-shopping-check\">kostenlosen Google-Shopping-Check</a>.</p>",
+  "faq": [
+    {
+      "q": "Wie lange bleiben Produkte im Merchant Center auf „Wird überprüft“?",
+      "r": "Laut Google-Hilfe dauert die Überprüfung für Shopping-Anzeigen und kostenlose Einträge in der Regel bis zu 3 bis 5 Werktage. Shopify und WooCommerce nennen denselben Zeitraum für die erste Prüfung. Das sind Richtwerte."
+    },
+    {
+      "q": "Warum werden meine Produkte nach einer Woche immer noch überprüft?",
+      "r": "Häufige Gründe sind eine Erstprüfung des Kontos, noch nicht abgerufene Bilder, Probleme auf der Website (Kontaktdaten, Rückgabe- oder Versandbedingungen, Produktdaten) oder eine defekte Synchronisierung. Prüfen Sie diese Punkte und beantragen Sie dann eine Überprüfung."
+    },
+    {
+      "q": "Hilft es, Produkte zu löschen und neu hochzuladen?",
+      "r": "Nein. Das behebt nichts und kann die Wartezeit neu starten. Besser: Shop und Daten korrigieren und einmal eine Überprüfung beantragen."
+    },
+    {
+      "q": "Wann erscheinen genehmigte Produkte auf Google?",
+      "r": "Laut Google können genehmigte Produkte innerhalb von 24 Stunden auf Google erscheinen."
+    },
+    {
+      "q": "Kann Conformo eine Freischaltung garantieren?",
+      "r": "Nein. Die Entscheidung trifft allein Google. Der Google-Shopping-Schutz prüft 12 Punkte Ihres Shops und erklärt die nötigen Korrekturen."
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Google Merchant Center-Hilfe – Produktübersicht im Merchant Center",
+      "url": "https://support.google.com/merchants/answer/12488712?hl=de"
+    },
+    {
+      "titre": "Google Merchant Center Help – Check product visibility and status",
+      "url": "https://support.google.com/merchants/answer/160491?hl=en"
+    },
+    {
+      "titre": "Google Merchant Center-Hilfe – Überprüfung Ihrer Probleme beantragen",
+      "url": "https://support.google.com/merchants/answer/13585221?hl=de"
+    },
+    {
+      "titre": "Google Merchant Center Help – Prepare your business for Merchant Center onboarding and reviews",
+      "url": "https://support.google.com/merchants/answer/16497298"
+    },
+    {
+      "titre": "Shopify Help – Syncing your products",
+      "url": "https://help.shopify.com/en/manual/online-sales-channels/marketplaces/google/getting-setup/syncing-products"
+    },
+    {
+      "titre": "WooCommerce – Google reviews and approvals",
+      "url": "https://woocommerce.com/document/google-for-woocommerce/get-started/google-reviews-and-approvals/"
+    },
+    {
+      "titre": "§ 5 DDG – Allgemeine Informationspflichten (gesetze-im-internet.de)",
+      "url": "https://www.gesetze-im-internet.de/ddg/__5.html"
+    }
+  ]
+}

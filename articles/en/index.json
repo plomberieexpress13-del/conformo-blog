@@ -1,6 +1,13 @@
 {
   "articles": [
     {
+      "slug": "merchant-center-products-under-review",
+      "title": "Merchant Center products stuck \"Under review\": how long and what to check",
+      "description": "Products stuck under review in Google Merchant Center? Official timings, the real causes and a checklist for Shopify, PrestaShop and WooCommerce.",
+      "date": "2026-12-31",
+      "category": "Guides"
+    },
+    {
       "slug": "merchant-center-request-review",
       "title": "Merchant Center request review: how to appeal a suspension (with template)",
       "description": "Merchant Center account suspended? The official steps to request a review, timelines, cool-down rules, a checklist and an appeal template.",

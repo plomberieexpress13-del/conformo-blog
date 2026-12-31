@@ -1,6 +1,13 @@
 {
   "articles": [
     {
+      "slug": "merchant-center-produits-en-cours-examen",
+      "title": "Produits Google Shopping bloqués « en cours d'examen » : combien de temps et que vérifier",
+      "description": "Produits bloqués en cours d'examen dans Merchant Center ? Délais officiels, vraies causes et checklist pour débloquer Shopify, PrestaShop et WooCommerce.",
+      "date": "2026-12-31",
+      "category": "Guides"
+    },
+    {
       "slug": "demande-reexamen-merchant-center",
       "title": "Demande de réexamen Merchant Center : les étapes et un modèle",
       "description": "Compte Merchant Center suspendu ? Les étapes officielles pour demander un réexamen, les délais, la checklist et un modèle de message prêt à adapter.",
